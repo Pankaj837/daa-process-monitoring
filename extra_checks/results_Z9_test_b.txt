@@ -1,0 +1,115 @@
+frozen settings (60, 5, 5) (20, 10, 8) 1 20 20
+{'seed': 413, 'data': 'run0', 'what': 'run', 'false': []}
+{'seed': 413, 'data': 'run', 'what': 'fault', 't': 233, 'unit': 'Mixer', 'kind': 'bias5', 'main': 0, 'extra': 0, 'delay': None, 'before': 20}
+{'seed': 413, 'data': 'run', 'what': 'fault', 't': 500, 'unit': 'Reactor', 'kind': 'bias5', 'main': 1, 'extra': 1, 'delay': 25, 'before': 0}
+{'seed': 413, 'data': 'run', 'what': 'fault', 't': 694, 'unit': 'Column2', 'kind': 'drift20', 'main': 0, 'extra': 1, 'delay': 34, 'before': 0}
+{'seed': 413, 'data': 'run', 'what': 'fault', 't': 1013, 'unit': 'Column1', 'kind': 'bias5', 'main': 0, 'extra': 1, 'delay': 25, 'before': 0}
+{'seed': 413, 'data': 'run', 'what': 'fault', 't': 1334, 'unit': 'Column2', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 413, 'data': 'run', 'what': 'fault', 't': 1660, 'unit': 'Column2', 'kind': 'bias5', 'main': 0, 'extra': 1, 'delay': 25, 'before': 0}
+{'seed': 413, 'data': 'run', 'what': 'fault', 't': 1875, 'unit': 'Mixer', 'kind': 'bias10', 'main': 0, 'extra': 0, 'delay': None, 'before': 20}
+{'seed': 413, 'data': 'run', 'what': 'fault', 't': 2278, 'unit': 'Mixer', 'kind': 'drift20', 'main': 0, 'extra': 0, 'delay': None, 'before': 20}
+{'seed': 413, 'data': 'run', 'what': 'fault', 't': 2957, 'unit': 'Column2', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 413, 'data': 'run', 'what': 'fault', 't': 3375, 'unit': 'Column1', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 413, 'data': 'run', 'what': 'fault', 't': 3877, 'unit': 'Column1', 'kind': 'drift20', 'main': 0, 'extra': 1, 'delay': 31, 'before': 0}
+{'seed': 413, 'data': 'run', 'what': 'run', 'false': []}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 200, 'unit': 'Column1', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 350, 'unit': 'Column2', 'kind': 'bias5', 'main': 0, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 500, 'unit': 'Mixer', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 650, 'unit': 'Mixer', 'kind': 'drift20', 'main': 1, 'extra': 1, 'delay': 37, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 800, 'unit': 'Mixer', 'kind': 'bias5', 'main': 0, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 950, 'unit': 'Column2', 'kind': 'drift20', 'main': 0, 'extra': 1, 'delay': 34, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 1100, 'unit': 'Reactor', 'kind': 'bias5', 'main': 0, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 1250, 'unit': 'Mixer', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 1400, 'unit': 'Column2', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 1550, 'unit': 'Column1', 'kind': 'bias5', 'main': 0, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 1700, 'unit': 'Column1', 'kind': 'drift20', 'main': 0, 'extra': 1, 'delay': 32, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 1850, 'unit': 'Column1', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 2000, 'unit': 'Reactor', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 2150, 'unit': 'Reactor', 'kind': 'drift20', 'main': 1, 'extra': 1, 'delay': 34, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 2300, 'unit': 'Column2', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 2450, 'unit': 'Reactor', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 2600, 'unit': 'Mixer', 'kind': 'bias5', 'main': 1, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 2750, 'unit': 'Column2', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 2900, 'unit': 'Reactor', 'kind': 'bias5', 'main': 1, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 3050, 'unit': 'Reactor', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 3200, 'unit': 'Mixer', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 3350, 'unit': 'Column1', 'kind': 'drift20', 'main': 0, 'extra': 1, 'delay': 99, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 3500, 'unit': 'Column1', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'fault', 't': 3650, 'unit': 'Reactor', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 413, 'data': 'flat', 'what': 'run', 'false': []}
+{'seed': 414, 'data': 'run0', 'what': 'run', 'false': []}
+{'seed': 414, 'data': 'run', 'what': 'fault', 't': 144, 'unit': 'Reactor', 'kind': 'bias5', 'main': 0, 'extra': 0, 'delay': None, 'before': 20}
+{'seed': 414, 'data': 'run', 'what': 'fault', 't': 468, 'unit': 'Column2', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 414, 'data': 'run', 'what': 'fault', 't': 692, 'unit': 'Column2', 'kind': 'bias5', 'main': 0, 'extra': 0, 'delay': None, 'before': 4}
+{'seed': 414, 'data': 'run', 'what': 'fault', 't': 1010, 'unit': 'Column1', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 414, 'data': 'run', 'what': 'fault', 't': 1264, 'unit': 'Column1', 'kind': 'bias20', 'main': 0, 'extra': 1, 'delay': 24, 'before': 20}
+{'seed': 414, 'data': 'run', 'what': 'fault', 't': 1595, 'unit': 'Column1', 'kind': 'bias5', 'main': 0, 'extra': 0, 'delay': None, 'before': 7}
+{'seed': 414, 'data': 'run', 'what': 'fault', 't': 2106, 'unit': 'Mixer', 'kind': 'bias5', 'main': 0, 'extra': 0, 'delay': None, 'before': 20}
+{'seed': 414, 'data': 'run', 'what': 'fault', 't': 2333, 'unit': 'Mixer', 'kind': 'drift20', 'main': 0, 'extra': 0, 'delay': None, 'before': 20}
+{'seed': 414, 'data': 'run', 'what': 'fault', 't': 3052, 'unit': 'Reactor', 'kind': 'drift20', 'main': 1, 'extra': 1, 'delay': 35, 'before': 0}
+{'seed': 414, 'data': 'run', 'what': 'fault', 't': 3525, 'unit': 'Column1', 'kind': 'drift20', 'main': 0, 'extra': 1, 'delay': 37, 'before': 0}
+{'seed': 414, 'data': 'run', 'what': 'fault', 't': 3829, 'unit': 'Mixer', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 414, 'data': 'run', 'what': 'run', 'false': []}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 200, 'unit': 'Mixer', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 350, 'unit': 'Column1', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 500, 'unit': 'Reactor', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 650, 'unit': 'Mixer', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 800, 'unit': 'Column1', 'kind': 'bias5', 'main': 0, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 950, 'unit': 'Reactor', 'kind': 'drift20', 'main': 1, 'extra': 0, 'delay': None, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 1100, 'unit': 'Column2', 'kind': 'bias5', 'main': 0, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 1250, 'unit': 'Column1', 'kind': 'drift20', 'main': 0, 'extra': 1, 'delay': 31, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 1400, 'unit': 'Mixer', 'kind': 'bias5', 'main': 1, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 1550, 'unit': 'Column1', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 1700, 'unit': 'Mixer', 'kind': 'drift20', 'main': 1, 'extra': 1, 'delay': 30, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 1850, 'unit': 'Reactor', 'kind': 'bias5', 'main': 1, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 2000, 'unit': 'Column2', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 2150, 'unit': 'Reactor', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 2300, 'unit': 'Column2', 'kind': 'drift20', 'main': 0, 'extra': 1, 'delay': 37, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 2450, 'unit': 'Column2', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 2600, 'unit': 'Column2', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 2750, 'unit': 'Mixer', 'kind': 'bias5', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 2900, 'unit': 'Reactor', 'kind': 'bias5', 'main': 1, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 3050, 'unit': 'Mixer', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 3200, 'unit': 'Reactor', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 3350, 'unit': 'Column2', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 3500, 'unit': 'Reactor', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'fault', 't': 3650, 'unit': 'Mixer', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 414, 'data': 'flat', 'what': 'run', 'false': []}
+{'seed': 415, 'data': 'run0', 'what': 'run', 'false': [(3249, 299)]}
+{'seed': 415, 'data': 'run', 'what': 'fault', 't': 222, 'unit': 'Mixer', 'kind': 'bias10', 'main': 0, 'extra': 1, 'delay': 27, 'before': 20}
+{'seed': 415, 'data': 'run', 'what': 'fault', 't': 507, 'unit': 'Reactor', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 415, 'data': 'run', 'what': 'fault', 't': 744, 'unit': 'Column1', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 415, 'data': 'run', 'what': 'fault', 't': 1107, 'unit': 'Mixer', 'kind': 'drift20', 'main': 1, 'extra': 1, 'delay': 31, 'before': 0}
+{'seed': 415, 'data': 'run', 'what': 'fault', 't': 1275, 'unit': 'Column1', 'kind': 'bias10', 'main': 0, 'extra': 1, 'delay': 27, 'before': 20}
+{'seed': 415, 'data': 'run', 'what': 'fault', 't': 1629, 'unit': 'Column1', 'kind': 'bias5', 'main': 0, 'extra': 0, 'delay': None, 'before': 1}
+{'seed': 415, 'data': 'run', 'what': 'fault', 't': 1996, 'unit': 'Column1', 'kind': 'drift20', 'main': 0, 'extra': 0, 'delay': None, 'before': 20}
+{'seed': 415, 'data': 'run', 'what': 'fault', 't': 2592, 'unit': 'Reactor', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 415, 'data': 'run', 'what': 'fault', 't': 2753, 'unit': 'Reactor', 'kind': 'bias5', 'main': 0, 'extra': 0, 'delay': None, 'before': 20}
+{'seed': 415, 'data': 'run', 'what': 'fault', 't': 3496, 'unit': 'Reactor', 'kind': 'drift20', 'main': 1, 'extra': 1, 'delay': 34, 'before': 0}
+{'seed': 415, 'data': 'run', 'what': 'fault', 't': 3710, 'unit': 'Column2', 'kind': 'drift20', 'main': 1, 'extra': 1, 'delay': 96, 'before': 8}
+{'seed': 415, 'data': 'run', 'what': 'run', 'false': [(3249, 299)]}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 200, 'unit': 'Mixer', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 350, 'unit': 'Column1', 'kind': 'drift20', 'main': 0, 'extra': 1, 'delay': 32, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 500, 'unit': 'Reactor', 'kind': 'drift20', 'main': 1, 'extra': 1, 'delay': 38, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 650, 'unit': 'Mixer', 'kind': 'bias5', 'main': 0, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 800, 'unit': 'Column2', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 950, 'unit': 'Reactor', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 1100, 'unit': 'Column2', 'kind': 'bias5', 'main': 0, 'extra': 1, 'delay': 25, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 1250, 'unit': 'Reactor', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 1400, 'unit': 'Mixer', 'kind': 'drift20', 'main': 1, 'extra': 1, 'delay': 33, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 1550, 'unit': 'Column1', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 1700, 'unit': 'Reactor', 'kind': 'bias5', 'main': 1, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 1850, 'unit': 'Column2', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 2000, 'unit': 'Column1', 'kind': 'bias5', 'main': 0, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 2150, 'unit': 'Column1', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 2300, 'unit': 'Column2', 'kind': 'drift20', 'main': 0, 'extra': 1, 'delay': 33, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 2450, 'unit': 'Mixer', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 2600, 'unit': 'Mixer', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 2750, 'unit': 'Reactor', 'kind': 'bias5', 'main': 1, 'extra': 1, 'delay': 24, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 2900, 'unit': 'Column1', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 3050, 'unit': 'Mixer', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 3200, 'unit': 'Reactor', 'kind': 'bias20', 'main': 1, 'extra': 1, 'delay': 22, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 3350, 'unit': 'Column2', 'kind': 'drift20', 'main': 1, 'extra': 1, 'delay': 32, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 3500, 'unit': 'Column2', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'fault', 't': 3650, 'unit': 'Reactor', 'kind': 'bias10', 'main': 1, 'extra': 1, 'delay': 23, 'before': 0}
+{'seed': 415, 'data': 'flat', 'what': 'run', 'false': []}

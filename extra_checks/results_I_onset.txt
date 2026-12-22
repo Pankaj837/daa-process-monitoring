@@ -1,0 +1,23 @@
+seed 42 true             rRBC tie-break 11/11   onset tie-break 11/11
+seed 42 recycle          rRBC tie-break 7/11   onset tie-break 11/11
+seed 42 fully connected  rRBC tie-break 7/11   onset tie-break 11/11
+seed  1 true             rRBC tie-break 11/11   onset tie-break 11/11
+seed  1 recycle          rRBC tie-break 8/11   onset tie-break 11/11
+seed  1 fully connected  rRBC tie-break 8/11   onset tie-break 11/11
+seed  2 true             rRBC tie-break 11/11   onset tie-break 11/11
+seed  2 recycle          rRBC tie-break 10/11   onset tie-break 11/11
+seed  2 fully connected  rRBC tie-break 9/11   onset tie-break 11/11
+seed  3 true             rRBC tie-break 11/11   onset tie-break 11/11
+seed  3 recycle          rRBC tie-break 9/11   onset tie-break 11/11
+seed  3 fully connected  rRBC tie-break 9/11   onset tie-break 11/11
+seed  4 true             rRBC tie-break 10/11   onset tie-break 10/11
+seed  4 recycle          rRBC tie-break 7/11   onset tie-break 10/11
+seed  4 fully connected  rRBC tie-break 8/11   onset tie-break 11/11
+seed  5 true             rRBC tie-break 11/11   onset tie-break 11/11
+seed  5 recycle          rRBC tie-break 10/11   onset tie-break 11/11
+seed  5 fully connected  rRBC tie-break 9/11   onset tie-break 11/11
+
+TOTALS:
+  true             rRBC tie-break 65/66   onset tie-break 65/66
+  recycle          rRBC tie-break 51/66   onset tie-break 65/66
+  fully connected  rRBC tie-break 50/66   onset tie-break 66/66

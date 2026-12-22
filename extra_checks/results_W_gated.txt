@@ -1,0 +1,5 @@
+1% seeds 42,1-5          {'comb+onset': 65, 'comb+onset gated': 66, 'true+onset gated': 66, 'onset only gated': 66, 'n': 66}  gated misses []
+1% seeds 100-119         {'comb+onset': 219, 'comb+onset gated': 219, 'true+onset gated': 220, 'onset only gated': 215, 'n': 220}  gated misses [(116, 2200, 'Column1')]
+0.3% seeds 42,1-5        {'comb+onset': 65, 'comb+onset gated': 65, 'true+onset gated': 65, 'onset only gated': 66, 'n': 66}  gated misses [(5, 3600, 'Reactor')]
+3% seeds 42,1-5          {'comb+onset': 45, 'comb+onset gated': 44, 'true+onset gated': 46, 'onset only gated': 44, 'n': 52}  gated misses [(42, 1800, 'Reactor'), (1, 101, 'Reactor'), (1, 2700, 'Column2'), (2, 2700, 'Mixer'), (2, 2700, 'Column2'), (4, 1800, 'Reactor'), (4, 2200, 'Column1'), (4, 2700, 'Column2')]
+realistic seeds 42,1-5   {'comb+onset': 65, 'comb+onset gated': 66, 'true+onset gated': 66, 'onset only gated': 66, 'n': 66}  gated misses []

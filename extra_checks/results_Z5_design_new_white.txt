@@ -1,0 +1,7 @@
+white med3 dv 42 {'det': 11, 'extra': 0, 'delay': 8.0, 'far': 0.0, 'n': 11, 'T1': 8, 'T3pc': 10, 'T3pc_on': 11, 'T3final': 11, 'T3vote_rrbc': 11, 'T3onset': 11, 'T3true': 11, 'pcflow': 0, 'ogflow': 1, 'vflow': 1}
+white med3 dv 1 {'det': 11, 'extra': 0, 'delay': 7.0, 'far': 0.0, 'n': 11, 'T1': 8, 'T3pc': 11, 'T3pc_on': 11, 'T3final': 11, 'T3vote_rrbc': 11, 'T3onset': 11, 'T3true': 11, 'pcflow': 1, 'ogflow': 1, 'vflow': 1}
+white med3 dv 2 {'det': 11, 'extra': 2, 'delay': 8.0, 'far': 0.0, 'n': 11, 'T1': 9, 'T3pc': 11, 'T3pc_on': 11, 'T3final': 11, 'T3vote_rrbc': 11, 'T3onset': 11, 'T3true': 11, 'pcflow': 1, 'ogflow': 1, 'vflow': 1}
+white med3 dv 3 {'det': 11, 'extra': 0, 'delay': 8.0, 'far': 0.0, 'n': 11, 'T1': 9, 'T3pc': 11, 'T3pc_on': 11, 'T3final': 11, 'T3vote_rrbc': 11, 'T3onset': 11, 'T3true': 11, 'pcflow': 1, 'ogflow': 1, 'vflow': 1}
+white med3 dv 4 {'det': 11, 'extra': 0, 'delay': 8.0, 'far': 0.0, 'n': 11, 'T1': 8, 'T3pc': 11, 'T3pc_on': 11, 'T3final': 11, 'T3vote_rrbc': 11, 'T3onset': 11, 'T3true': 11, 'pcflow': 1, 'ogflow': 0, 'vflow': 1}
+white med3 dv 5 {'det': 11, 'extra': 0, 'delay': 8.0, 'far': 0.0, 'n': 11, 'T1': 8, 'T3pc': 8, 'T3pc_on': 11, 'T3final': 11, 'T3vote_rrbc': 11, 'T3onset': 11, 'T3true': 11, 'pcflow': 0, 'ogflow': 1, 'vflow': 1}
+== white med3 dv seeds 42..5 (6): detected 66/66 extra 2 delay 8  T1 50/66  T3 PC 62/66  T3 final 66/66  T3 true 66/66  vote=flow 6/6

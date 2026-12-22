@@ -1,0 +1,36 @@
+--- noise 0.3 %
+seed 42 PC consensus             graph C1>C2, Mi>Re                       T3 8/11  T3(scc rule) 8/11
+seed 42 Granger majority         graph C1>C2, C1>Re, Mi>C1, Mi>Re, Re>C1, Re>C2, Re>Mi T3 8/11  T3(scc rule) 7/11
+seed 42 PC ∩ Granger             graph C1>C2, Mi>Re                       T3 8/11  T3(scc rule) 8/11
+seed 42 PC(≥4/12) ∩ Granger      graph C1>C2, Mi>C1, Mi>Re, Re>C1, Re>C2  T3 11/11  T3(scc rule) 11/11
+seed 42 avg vote > 0.5           graph C1>C2, Mi>C1, Mi>Re, Re>C1, Re>C2  T3 11/11  T3(scc rule) 11/11
+seed 42 Granger, PC direction    graph C1>C2, Mi>C1, Mi>Re, Re>C1, Re>C2  T3 11/11  T3(scc rule) 11/11
+--- noise 0.3 %
+seed  1 PC consensus             graph Mi>Re, Re>C1                       T3 10/11  T3(scc rule) 10/11
+seed  1 Granger majority         graph C1>C2, C1>Re, Mi>C1, Mi>C2, Mi>Re, Re>C1 T3 10/11  T3(scc rule) 10/11
+seed  1 PC ∩ Granger             graph Mi>Re, Re>C1                       T3 10/11  T3(scc rule) 10/11
+seed  1 PC(≥4/12) ∩ Granger      graph C1>C2, Mi>C1, Mi>Re, Re>C1         T3 11/11  T3(scc rule) 11/11
+seed  1 avg vote > 0.5           graph C1>C2, Mi>C1, Mi>Re, Re>C1         T3 11/11  T3(scc rule) 11/11
+seed  1 Granger, PC direction    graph C1>C2, Mi>C1, Mi>Re, Re>C1         T3 11/11  T3(scc rule) 11/11
+--- noise 3.0 %
+seed 42 PC consensus             graph C1>C2, C2>Re, Re>C1                T3 5/7  T3(scc rule) 3/7
+seed 42 Granger majority         graph C1>C2, Re>C1                       T3 5/7  T3(scc rule) 5/7
+seed 42 PC ∩ Granger             graph C1>C2, Re>C1                       T3 5/7  T3(scc rule) 5/7
+seed 42 PC(≥4/12) ∩ Granger      graph C1>C2, Re>C1                       T3 5/7  T3(scc rule) 5/7
+seed 42 avg vote > 0.5           graph C1>C2, Re>C1                       T3 5/7  T3(scc rule) 5/7
+seed 42 Granger, PC direction    graph C1>C2, Re>C1                       T3 5/7  T3(scc rule) 5/7
+--- noise 3.0 %
+seed  1 PC consensus             graph C1>C2, Re>C1                       T3 6/9  T3(scc rule) 6/9
+seed  1 Granger majority         graph C1>C2, Re>C1                       T3 6/9  T3(scc rule) 6/9
+seed  1 PC ∩ Granger             graph C1>C2, Re>C1                       T3 6/9  T3(scc rule) 6/9
+seed  1 PC(≥4/12) ∩ Granger      graph C1>C2, Re>C1                       T3 6/9  T3(scc rule) 6/9
+seed  1 avg vote > 0.5           graph C1>C2, Re>C1                       T3 6/9  T3(scc rule) 6/9
+seed  1 Granger, PC direction    graph C1>C2, Re>C1                       T3 6/9  T3(scc rule) 6/9
+
+TOTALS over 2 seeds x 2 noise levels:
+  PC consensus             T3 29/38  T3(scc rule) 27/38  graph=flowsheet 0/4
+  Granger majority         T3 29/38  T3(scc rule) 28/38  graph=flowsheet 0/4
+  PC ∩ Granger             T3 29/38  T3(scc rule) 29/38  graph=flowsheet 0/4
+  PC(≥4/12) ∩ Granger      T3 33/38  T3(scc rule) 33/38  graph=flowsheet 0/4
+  avg vote > 0.5           T3 33/38  T3(scc rule) 33/38  graph=flowsheet 0/4
+  Granger, PC direction    T3 33/38  T3(scc rule) 33/38  graph=flowsheet 0/4

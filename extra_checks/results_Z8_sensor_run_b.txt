@@ -1,0 +1,115 @@
+{'seed': 405, 'what': 'sensor', 't': 251, 'unit': 'Column1', 'kind': 'drift20', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 405, 'what': 'sensor', 't': 450, 'unit': 'Reactor', 'kind': 'bias20', 'det': 1, 'over': 1, 'before': 0, 'delay': 1, 'T1': 1, 'T3': 1, 'root': 'Reactor', 'anom': 1, 'sensor': 1, 'moved': 2}
+{'seed': 405, 'what': 'sensor', 't': 750, 'unit': 'Mixer', 'kind': 'bias20', 'det': 1, 'over': 1, 'before': 0, 'delay': 1, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 405, 'what': 'sensor', 't': 1050, 'unit': 'Reactor', 'kind': 'bias5', 'det': 1, 'over': 1, 'before': 0, 'delay': 5, 'T1': 1, 'T3': 1, 'root': 'Reactor', 'anom': 1, 'sensor': 1, 'moved': 2}
+{'seed': 405, 'what': 'sensor', 't': 1350, 'unit': 'Mixer', 'kind': 'bias10', 'det': 1, 'over': 1, 'before': 0, 'delay': 3, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 1, 'sensor': 1, 'moved': 2}
+{'seed': 405, 'what': 'sensor', 't': 1650, 'unit': 'Mixer', 'kind': 'bias5', 'det': 1, 'over': 1, 'before': 0, 'delay': 7, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 405, 'what': 'sensor', 't': 1950, 'unit': 'Reactor', 'kind': 'drift20', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 405, 'what': 'sensor', 't': 2350, 'unit': 'Column1', 'kind': 'bias10', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 405, 'what': 'sensor', 't': 2850, 'unit': 'Column1', 'kind': 'bias20', 'det': 0, 'over': 1, 'before': 5}
+{'seed': 405, 'what': 'sensor', 't': 3350, 'unit': 'Column2', 'kind': 'bias5', 'det': 0, 'over': 0, 'before': 0}
+{'seed': 405, 'what': 'sensor', 't': 3750, 'unit': 'Column2', 'kind': 'bias20', 'det': 0, 'over': 1, 'before': 2}
+{'seed': 405, 'what': 'step', 't': 101, 'unit': 'Mixer', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 76}
+{'seed': 405, 'what': 'step', 't': 300, 'unit': 'Reactor', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 46}
+{'seed': 405, 'what': 'step', 't': 600, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 24}
+{'seed': 405, 'what': 'step', 't': 900, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 15}
+{'seed': 405, 'what': 'step', 't': 1200, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 48}
+{'seed': 405, 'what': 'step', 't': 1500, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 35}
+{'seed': 405, 'what': 'step', 't': 1800, 'unit': 'Column2|Mixer', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 42}
+{'seed': 405, 'what': 'step', 't': 2200, 'unit': 'Reactor', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 66}
+{'seed': 405, 'what': 'step', 't': 2700, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 24}
+{'seed': 405, 'what': 'step', 't': 3200, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 15}
+{'seed': 405, 'what': 'step', 't': 3600, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 42}
+{'seed': 405, 'what': 'run', 'kind': 'run', 'spurious': 2, 'late': [(52, 'bias5', 'Reactor', 'Reactor'), (377, 'bias5', 'Column2', 'Column2')], 'graph': 1} (46 s)
+{'seed': 406, 'what': 'sensor', 't': 251, 'unit': 'Column2', 'kind': 'bias5', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 406, 'what': 'sensor', 't': 450, 'unit': 'Mixer', 'kind': 'drift20', 'det': 1, 'over': 1, 'before': 0, 'delay': 8, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 1, 'sensor': 1, 'moved': 2}
+{'seed': 406, 'what': 'sensor', 't': 750, 'unit': 'Reactor', 'kind': 'bias5', 'det': 1, 'over': 1, 'before': 0, 'delay': 5, 'T1': 1, 'T3': 1, 'root': 'Reactor', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 406, 'what': 'sensor', 't': 1050, 'unit': 'Column1', 'kind': 'bias10', 'det': 1, 'over': 1, 'before': 0, 'delay': 6, 'T1': 1, 'T3': 1, 'root': 'Column1', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 406, 'what': 'sensor', 't': 1350, 'unit': 'Mixer', 'kind': 'bias10', 'det': 1, 'over': 1, 'before': 0, 'delay': 2, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 406, 'what': 'sensor', 't': 1650, 'unit': 'Column1', 'kind': 'drift20', 'det': 0, 'over': 0, 'before': 0}
+{'seed': 406, 'what': 'sensor', 't': 1950, 'unit': 'Mixer', 'kind': 'bias20', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 406, 'what': 'sensor', 't': 2350, 'unit': 'Column2', 'kind': 'bias10', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 406, 'what': 'sensor', 't': 2850, 'unit': 'Column2', 'kind': 'bias20', 'det': 0, 'over': 1, 'before': 3}
+{'seed': 406, 'what': 'sensor', 't': 3350, 'unit': 'Reactor', 'kind': 'bias20', 'det': 1, 'over': 1, 'before': 0, 'delay': 1, 'T1': 1, 'T3': 1, 'root': 'Reactor', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 406, 'what': 'sensor', 't': 3750, 'unit': 'Mixer', 'kind': 'bias5', 'det': 1, 'over': 1, 'before': 0, 'delay': 6, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 2, 'sensor': 1, 'moved': 5}
+{'seed': 406, 'what': 'step', 't': 101, 'unit': 'Mixer', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 72}
+{'seed': 406, 'what': 'step', 't': 300, 'unit': 'Reactor', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 39}
+{'seed': 406, 'what': 'step', 't': 600, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 25}
+{'seed': 406, 'what': 'step', 't': 900, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 9}
+{'seed': 406, 'what': 'step', 't': 1200, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 47}
+{'seed': 406, 'what': 'step', 't': 1500, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 35}
+{'seed': 406, 'what': 'step', 't': 1800, 'unit': 'Column2|Mixer', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 60}
+{'seed': 406, 'what': 'step', 't': 2200, 'unit': 'Reactor', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 69}
+{'seed': 406, 'what': 'step', 't': 2700, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 25}
+{'seed': 406, 'what': 'step', 't': 3200, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 18}
+{'seed': 406, 'what': 'step', 't': 3600, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 42}
+{'seed': 406, 'what': 'run', 'kind': 'run', 'spurious': 0, 'late': [], 'graph': 1} (25 s)
+{'seed': 407, 'what': 'sensor', 't': 251, 'unit': 'Reactor', 'kind': 'drift20', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 407, 'what': 'sensor', 't': 450, 'unit': 'Reactor', 'kind': 'bias20', 'det': 1, 'over': 1, 'before': 0, 'delay': 2, 'T1': 1, 'T3': 1, 'root': 'Reactor', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 407, 'what': 'sensor', 't': 750, 'unit': 'Column1', 'kind': 'drift20', 'det': 0, 'over': 0, 'before': 0}
+{'seed': 407, 'what': 'sensor', 't': 1050, 'unit': 'Mixer', 'kind': 'drift20', 'det': 1, 'over': 1, 'before': 0, 'delay': 19, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 407, 'what': 'sensor', 't': 1350, 'unit': 'Column1', 'kind': 'bias20', 'det': 1, 'over': 1, 'before': 0, 'delay': 2, 'T1': 1, 'T3': 1, 'root': 'Column1', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 407, 'what': 'sensor', 't': 1650, 'unit': 'Mixer', 'kind': 'bias20', 'det': 1, 'over': 1, 'before': 0, 'delay': 2, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 1, 'sensor': 1, 'moved': 2}
+{'seed': 407, 'what': 'sensor', 't': 1950, 'unit': 'Reactor', 'kind': 'bias10', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 407, 'what': 'sensor', 't': 2350, 'unit': 'Column2', 'kind': 'bias10', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 407, 'what': 'sensor', 't': 2850, 'unit': 'Column2', 'kind': 'bias5', 'det': 1, 'over': 1, 'before': 3, 'delay': 7, 'T1': 1, 'T3': 1, 'root': 'Column2', 'anom': 1, 'sensor': 1, 'moved': 5}
+{'seed': 407, 'what': 'sensor', 't': 3350, 'unit': 'Mixer', 'kind': 'bias10', 'det': 1, 'over': 1, 'before': 0, 'delay': 4, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 407, 'what': 'sensor', 't': 3750, 'unit': 'Column2', 'kind': 'drift20', 'det': 0, 'over': 0, 'before': 1}
+{'seed': 407, 'what': 'step', 't': 101, 'unit': 'Mixer', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 63}
+{'seed': 407, 'what': 'step', 't': 300, 'unit': 'Reactor', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 44}
+{'seed': 407, 'what': 'step', 't': 600, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 24}
+{'seed': 407, 'what': 'step', 't': 900, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 13}
+{'seed': 407, 'what': 'step', 't': 1200, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 46}
+{'seed': 407, 'what': 'step', 't': 1500, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 33}
+{'seed': 407, 'what': 'step', 't': 1800, 'unit': 'Column2|Mixer', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 49}
+{'seed': 407, 'what': 'step', 't': 2200, 'unit': 'Reactor', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 71}
+{'seed': 407, 'what': 'step', 't': 2700, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 24}
+{'seed': 407, 'what': 'step', 't': 3200, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 16}
+{'seed': 407, 'what': 'step', 't': 3600, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 46}
+{'seed': 407, 'what': 'run', 'kind': 'run', 'spurious': 1, 'late': [(82, 'drift20', 'Mixer', 'Mixer')], 'graph': 1} (50 s)
+{'seed': 408, 'what': 'sensor', 't': 251, 'unit': 'Reactor', 'kind': 'drift20', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 408, 'what': 'sensor', 't': 450, 'unit': 'Mixer', 'kind': 'drift20', 'det': 1, 'over': 1, 'before': 0, 'delay': 14, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 1, 'sensor': 1, 'moved': 2}
+{'seed': 408, 'what': 'sensor', 't': 750, 'unit': 'Mixer', 'kind': 'bias5', 'det': 1, 'over': 1, 'before': 0, 'delay': 5, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 408, 'what': 'sensor', 't': 1050, 'unit': 'Reactor', 'kind': 'bias20', 'det': 1, 'over': 1, 'before': 0, 'delay': 2, 'T1': 1, 'T3': 1, 'root': 'Reactor', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 408, 'what': 'sensor', 't': 1350, 'unit': 'Column2', 'kind': 'bias5', 'det': 0, 'over': 0, 'before': 0}
+{'seed': 408, 'what': 'sensor', 't': 1650, 'unit': 'Column1', 'kind': 'bias20', 'det': 1, 'over': 1, 'before': 0, 'delay': 3, 'T1': 1, 'T3': 1, 'root': 'Column1', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 408, 'what': 'sensor', 't': 1950, 'unit': 'Reactor', 'kind': 'bias10', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 408, 'what': 'sensor', 't': 2350, 'unit': 'Column1', 'kind': 'bias5', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 408, 'what': 'sensor', 't': 2850, 'unit': 'Column1', 'kind': 'bias10', 'det': 1, 'over': 1, 'before': 0, 'delay': 3, 'T1': 1, 'T3': 1, 'root': 'Column1', 'anom': 2, 'sensor': 1, 'moved': 6}
+{'seed': 408, 'what': 'sensor', 't': 3350, 'unit': 'Column2', 'kind': 'bias10', 'det': 1, 'over': 1, 'before': 0, 'delay': 6, 'T1': 1, 'T3': 1, 'root': 'Column2', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 408, 'what': 'sensor', 't': 3750, 'unit': 'Mixer', 'kind': 'bias20', 'det': 1, 'over': 1, 'before': 0, 'delay': 1, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 2, 'sensor': 1, 'moved': 6}
+{'seed': 408, 'what': 'step', 't': 101, 'unit': 'Mixer', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 37}
+{'seed': 408, 'what': 'step', 't': 300, 'unit': 'Reactor', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 47}
+{'seed': 408, 'what': 'step', 't': 600, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 26}
+{'seed': 408, 'what': 'step', 't': 900, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 12}
+{'seed': 408, 'what': 'step', 't': 1200, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 51}
+{'seed': 408, 'what': 'step', 't': 1500, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 34}
+{'seed': 408, 'what': 'step', 't': 1800, 'unit': 'Column2|Mixer', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 52}
+{'seed': 408, 'what': 'step', 't': 2200, 'unit': 'Reactor', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 67}
+{'seed': 408, 'what': 'step', 't': 2700, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 27}
+{'seed': 408, 'what': 'step', 't': 3200, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 20}
+{'seed': 408, 'what': 'step', 't': 3600, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 46}
+{'seed': 408, 'what': 'run', 'kind': 'run', 'spurious': 1, 'late': [(78, 'drift20', 'Mixer', 'Mixer')], 'graph': 1} (24 s)
+{'seed': 409, 'what': 'sensor', 't': 251, 'unit': 'Column1', 'kind': 'bias20', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 409, 'what': 'sensor', 't': 450, 'unit': 'Column2', 'kind': 'bias10', 'det': 1, 'over': 1, 'before': 0, 'delay': 3, 'T1': 1, 'T3': 1, 'root': 'Column2', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 409, 'what': 'sensor', 't': 750, 'unit': 'Column1', 'kind': 'bias5', 'det': 1, 'over': 1, 'before': 0, 'delay': 8, 'T1': 1, 'T3': 1, 'root': 'Column1', 'anom': 0, 'sensor': 1, 'moved': 1}
+{'seed': 409, 'what': 'sensor', 't': 1050, 'unit': 'Column2', 'kind': 'bias20', 'det': 1, 'over': 1, 'before': 0, 'delay': 2, 'T1': 1, 'T3': 1, 'root': 'Column2', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 409, 'what': 'sensor', 't': 1350, 'unit': 'Column2', 'kind': 'drift20', 'det': 0, 'over': 0, 'before': 0}
+{'seed': 409, 'what': 'sensor', 't': 1650, 'unit': 'Reactor', 'kind': 'drift20', 'det': 1, 'over': 1, 'before': 0, 'delay': 12, 'T1': 1, 'T3': 1, 'root': 'Reactor', 'anom': 1, 'sensor': 1, 'moved': 3}
+{'seed': 409, 'what': 'sensor', 't': 1950, 'unit': 'Mixer', 'kind': 'bias5', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 409, 'what': 'sensor', 't': 2350, 'unit': 'Mixer', 'kind': 'bias20', 'det': 0, 'over': 1, 'before': 20}
+{'seed': 409, 'what': 'sensor', 't': 2850, 'unit': 'Column1', 'kind': 'drift20', 'det': 1, 'over': 1, 'before': 0, 'delay': 18, 'T1': 1, 'T3': 1, 'root': 'Column1', 'anom': 1, 'sensor': 1, 'moved': 5}
+{'seed': 409, 'what': 'sensor', 't': 3350, 'unit': 'Mixer', 'kind': 'drift20', 'det': 1, 'over': 1, 'before': 0, 'delay': 13, 'T1': 1, 'T3': 1, 'root': 'Mixer', 'anom': 1, 'sensor': 1, 'moved': 1}
+{'seed': 409, 'what': 'sensor', 't': 3750, 'unit': 'Column1', 'kind': 'bias10', 'det': 1, 'over': 1, 'before': 0, 'delay': 3, 'T1': 1, 'T3': 1, 'root': 'Column1', 'anom': 1, 'sensor': 1, 'moved': 4}
+{'seed': 409, 'what': 'step', 't': 101, 'unit': 'Mixer', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 69}
+{'seed': 409, 'what': 'step', 't': 300, 'unit': 'Reactor', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 59}
+{'seed': 409, 'what': 'step', 't': 600, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 24}
+{'seed': 409, 'what': 'step', 't': 900, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 11}
+{'seed': 409, 'what': 'step', 't': 1200, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 42}
+{'seed': 409, 'what': 'step', 't': 1500, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 37}
+{'seed': 409, 'what': 'step', 't': 1800, 'unit': 'Column2|Mixer', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 55}
+{'seed': 409, 'what': 'step', 't': 2200, 'unit': 'Reactor', 'kind': 'MV', 'det': 1, 'T1': 0, 'T3': 1, 'moved': 70}
+{'seed': 409, 'what': 'step', 't': 2700, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 23}
+{'seed': 409, 'what': 'step', 't': 3200, 'unit': 'Column2', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 16}
+{'seed': 409, 'what': 'step', 't': 3600, 'unit': 'Column1', 'kind': 'MV', 'det': 1, 'T1': 1, 'T3': 1, 'moved': 41}
+{'seed': 409, 'what': 'run', 'kind': 'run', 'spurious': 3, 'late': [(73, 'drift20', 'Reactor', 'Reactor'), (96, 'drift20', 'Column1', 'Column1'), (77, 'drift20', 'Mixer', 'Mixer')], 'graph': 1} (23 s)

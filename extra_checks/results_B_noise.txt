@@ -1,0 +1,7 @@
+check: temperature means [305.2 296.7 320.  334.4 363.8]  pressure means [1.115 1.125 1.135]
+realistic noise seed 42: detected 11/11 extra 0 delay 8 far 0.0025 T1 8/11 graph=[('Column1', 'Column2'), ('Column2', 'Reactor'), ('Reactor', 'Column1')] T3(consensus) 10/11 T3(true) 11/11
+realistic noise seed  1: detected 11/11 extra 0 delay 8 far 0.0025 T1 8/11 graph=flowsheet T3(consensus) 11/11 T3(true) 11/11
+realistic noise seed  2: detected 11/11 extra 2 delay 7 far 0.0025 T1 9/11 graph=flowsheet T3(consensus) 11/11 T3(true) 11/11
+realistic noise seed  3: detected 11/11 extra 1 delay 7 far 0.0025 T1 9/11 graph=flowsheet T3(consensus) 11/11 T3(true) 11/11
+realistic noise seed  4: detected 11/11 extra 1 delay 8 far 0.0025 T1 8/11 graph=flowsheet T3(consensus) 10/11 T3(true) 10/11
+realistic noise seed  5: detected 11/11 extra 0 delay 8 far 0.0025 T1 9/11 graph=[('Column1', 'Column2'), ('Reactor', 'Column1')] T3(consensus) 10/11 T3(true) 11/11

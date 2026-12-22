@@ -1,0 +1,2 @@
+== flat t3 none emp: false events 117 over 20 runs [7, 1, 4, 6, 9, 9, 5, 4, 5, 9, 5, 4, 4, 4, 8, 5, 4, 2, 9, 13]  time over limit 2.266%  per-run max 4.57%
+== flat t3 med3 dv: false events 4 over 20 runs [0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]  time over limit 0.039%  per-run max 0.18%

@@ -1,0 +1,2 @@
+== flat AR=0.5 none emp: false events 3 over 20 runs [0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]  time over limit 0.018%  per-run max 0.16%
+== flat AR=0.5 med3 dv: false events 0 over 20 runs [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  time over limit 0.003%  per-run max 0.05%

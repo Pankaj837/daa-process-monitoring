@@ -1,0 +1,38 @@
+seed 42 Granger B=10 lags=1: cyclic=True  T3 old rule 9/11  scc rule 9/11
+seed 42 Granger B=10 lags=2: cyclic=False  T3 old rule 11/11  scc rule 11/11
+seed 42 Granger B=5 lags=2: cyclic=True  T3 old rule 11/11  scc rule 11/11
+seed 42 Granger B=5 lags=4: cyclic=False  T3 old rule 11/11  scc rule 11/11
+seed 42 true graph: old rule 11/11  scc rule 11/11
+seed 42 recycle graph: old rule 7/11  scc rule 7/11
+seed  1 Granger B=10 lags=1: cyclic=True  T3 old rule 11/11  scc rule 11/11
+seed  1 Granger B=10 lags=2: cyclic=False  T3 old rule 11/11  scc rule 11/11
+seed  1 Granger B=5 lags=2: cyclic=True  T3 old rule 11/11  scc rule 11/11
+seed  1 Granger B=5 lags=4: cyclic=False  T3 old rule 11/11  scc rule 11/11
+seed  1 true graph: old rule 11/11  scc rule 11/11
+seed  1 recycle graph: old rule 8/11  scc rule 8/11
+seed  2 Granger B=10 lags=1: cyclic=True  T3 old rule 10/11  scc rule 10/11
+seed  2 Granger B=10 lags=2: cyclic=False  T3 old rule 11/11  scc rule 11/11
+seed  2 Granger B=5 lags=2: cyclic=True  T3 old rule 10/11  scc rule 10/11
+seed  2 Granger B=5 lags=4: cyclic=False  T3 old rule 11/11  scc rule 11/11
+seed  2 true graph: old rule 11/11  scc rule 11/11
+seed  2 recycle graph: old rule 9/11  scc rule 10/11
+seed  3 Granger B=10 lags=1: cyclic=True  T3 old rule 10/11  scc rule 10/11
+seed  3 Granger B=10 lags=2: cyclic=True  T3 old rule 11/11  scc rule 11/11
+seed  3 Granger B=5 lags=2: cyclic=True  T3 old rule 10/11  scc rule 10/11
+seed  3 Granger B=5 lags=4: cyclic=False  T3 old rule 11/11  scc rule 11/11
+seed  3 true graph: old rule 11/11  scc rule 11/11
+seed  3 recycle graph: old rule 9/11  scc rule 9/11
+seed  4 Granger B=10 lags=1: cyclic=True  T3 old rule 8/11  scc rule 8/11
+seed  4 Granger B=10 lags=2: cyclic=True  T3 old rule 10/11  scc rule 10/11
+seed  4 Granger B=5 lags=2: cyclic=False  T3 old rule 10/11  scc rule 10/11
+seed  4 Granger B=5 lags=4: cyclic=True  T3 old rule 10/11  scc rule 10/11
+seed  4 true graph: old rule 10/11  scc rule 10/11
+seed  4 recycle graph: old rule 7/11  scc rule 7/11
+seed  5 Granger B=10 lags=1: cyclic=True  T3 old rule 9/11  scc rule 9/11
+seed  5 Granger B=10 lags=2: cyclic=True  T3 old rule 10/11  scc rule 10/11
+seed  5 Granger B=5 lags=2: cyclic=True  T3 old rule 9/11  scc rule 9/11
+seed  5 Granger B=5 lags=4: cyclic=True  T3 old rule 10/11  scc rule 10/11
+seed  5 true graph: old rule 11/11  scc rule 11/11
+seed  5 recycle graph: old rule 9/11  scc rule 10/11
+
+TOTALS: {'granger old': 246, 'granger scc': 246, 'recycle old': 49, 'recycle scc': 51, 'true old': 65, 'true scc': 65, 'n': 66, 'ng': 264}

@@ -1,0 +1,6 @@
+-- white none emp: (seed, minute, last step, minutes since, noise-free C / limit)
+[(302, 1773, 1500, 273, 0.0), (313, 2534, 2200, 334, 0.328), (315, 2556, 2200, 356, 0.203)]
+== where white none emp: 3 spurious; after the 1800 step 0, of them 240-360 min after 0; noise-free C/limit: median 0.20, >=1 0, 0.5-1 0, 0.1-0.5 2, <0.1 1
+-- white med3 dv: (seed, minute, last step, minutes since, noise-free C / limit)
+[(306, 2545, 2200, 345, 0.205), (306, 2844, 2700, 144, 0.187), (317, 4082, 3600, 482, 0.0)]
+== where white med3 dv: 3 spurious; after the 1800 step 0, of them 240-360 min after 0; noise-free C/limit: median 0.19, >=1 0, 0.5-1 0, 0.1-0.5 2, <0.1 1

@@ -1,0 +1,6 @@
+K=2: onset rule 33/33  misses []
+K=5: onset rule 33/33  misses []
+WP=5: onset rule 32/32  misses []
+WP=15: onset rule 33/33  misses []
+NB=30: onset rule 30/31  misses [(42, 2200, 'Column1')]
+NB=90: onset rule 29/32  misses [(42, 101, 'Column1'), (1, 101, 'Reactor'), (2, 101, 'Reactor')]

@@ -1,0 +1,18 @@
+seed 42: graph = flowsheet  votes {('Column1', 'Column2'): 4, ('Mixer', 'Reactor'): 2, ('Reactor', 'Column1'): 2, ('Reactor', 'Column2'): 1, ('Column1', 'Reactor'): 1, ('Mixer', 'Column1'): 1, ('Column2', 'Mixer'): 1, ('Column2', 'Reactor'): 1, ('Column2', 'Column1'): 1}
+    event 106 first-crossing offsets (min): {'Mixer': np.int64(-12), 'Reactor': np.int64(-9)}
+    event 313 first-crossing offsets (min): {'Column1': np.int64(-14)}
+    event 608 first-crossing offsets (min): {'Reactor': np.int64(16), 'Column1': np.int64(-10), 'Column2': np.int64(25)}
+    event 908 first-crossing offsets (min): {'Column2': np.int64(-10)}
+    event 1203 first-crossing offsets (min): {'Column1': np.int64(-10), 'Column2': np.int64(-3)}
+    event 1502 first-crossing offsets (min): {'Column2': np.int64(-9)}
+    event 1803 first-crossing offsets (min): {'Mixer': np.int64(-7), 'Reactor': np.int64(-5), 'Column1': np.int64(-3), 'Column2': np.int64(-9)}
+    event 2213 first-crossing offsets (min): {'Reactor': np.int64(-17), 'Column1': np.int64(-15)}
+    event 2708 first-crossing offsets (min): {'Column1': np.int64(-11), 'Column2': np.int64(13)}
+    event 2856 first-crossing offsets (min): {}
+    event 3208 first-crossing offsets (min): {'Column2': np.int64(-10)}
+    event 3603 first-crossing offsets (min): {'Column1': np.int64(-9), 'Column2': np.int64(-4)}
+seed  1: graph [('Column1', 'Column2'), ('Mixer', 'Column1'), ('Mixer', 'Reactor')]  votes {('Column1', 'Column2'): 4, ('Mixer', 'Reactor'): 3, ('Mixer', 'Column1'): 2, ('Reactor', 'Column1'): 1, ('Column2', 'Reactor'): 1, ('Column2', 'Column1'): 1}
+seed  2: graph [('Column1', 'Column2')]  votes {('Column1', 'Column2'): 4, ('Reactor', 'Column2'): 1, ('Mixer', 'Reactor'): 1, ('Mixer', 'Column1'): 1, ('Reactor', 'Column1'): 1, ('Column2', 'Mixer'): 1, ('Column2', 'Reactor'): 1, ('Column2', 'Column1'): 1}
+seed  3: graph [('Column1', 'Column2'), ('Mixer', 'Reactor')]  votes {('Column1', 'Column2'): 4, ('Mixer', 'Reactor'): 2, ('Mixer', 'Column1'): 1, ('Column2', 'Mixer'): 1, ('Column2', 'Reactor'): 1, ('Column2', 'Column1'): 1}
+seed  4: graph [('Column1', 'Column2'), ('Column2', 'Reactor'), ('Mixer', 'Column1'), ('Reactor', 'Column1')]  votes {('Column1', 'Column2'): 5, ('Reactor', 'Column1'): 3, ('Column2', 'Reactor'): 3, ('Mixer', 'Column1'): 2, ('Column1', 'Reactor'): 2, ('Mixer', 'Column2'): 1, ('Column2', 'Mixer'): 1, ('Column2', 'Column1'): 1}
+seed  5: graph [('Column1', 'Column2'), ('Column2', 'Reactor'), ('Mixer', 'Reactor')]  votes {('Column1', 'Column2'): 4, ('Column2', 'Reactor'): 3, ('Mixer', 'Reactor'): 2, ('Column1', 'Reactor'): 2, ('Reactor', 'Column1'): 2, ('Reactor', 'Column2'): 1, ('Mixer', 'Column1'): 1, ('Column2', 'Mixer'): 1, ('Column2', 'Column1'): 1}

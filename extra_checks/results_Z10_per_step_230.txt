@@ -1,0 +1,120 @@
+{'seed': 230, 'step': 101, 'unit': 'Mixer', 'delay': 12, 'T1': 'Reactor', 'T3pc': 'Reactor', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 230, 'step': 300, 'unit': 'Reactor', 'delay': 13, 'T1': 'Reactor', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 230, 'step': 600, 'unit': 'Column1', 'delay': None}
+{'seed': 230, 'step': 900, 'unit': 'Column2', 'delay': 6, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 230, 'step': 1200, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 230, 'step': 1500, 'unit': 'Column2', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 230, 'step': 1800, 'unit': 'Column2|Mixer', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 230, 'step': 2200, 'unit': 'Reactor', 'delay': 13, 'T1': 'Column2', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 230, 'step': 2700, 'unit': 'Column1', 'delay': 4, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 230, 'step': 3200, 'unit': 'Column2', 'delay': 7, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 230, 'step': 3600, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 230, 'graphs': {'PC': ['Column1>Column2', 'Reactor>Column1'], 'Granger': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'onset': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'vote': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1']}}
+{'seed': 231, 'step': 101, 'unit': 'Mixer', 'delay': 10, 'T1': 'Reactor', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 231, 'step': 300, 'unit': 'Reactor', 'delay': 13, 'T1': 'Column1', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 231, 'step': 600, 'unit': 'Column1', 'delay': 7, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 231, 'step': 900, 'unit': 'Column2', 'delay': 8, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 231, 'step': 1200, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 231, 'step': 1500, 'unit': 'Column2', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 231, 'step': 1800, 'unit': 'Column2|Mixer', 'delay': 3, 'T1': 'Reactor', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 231, 'step': 2200, 'unit': 'Reactor', 'delay': 13, 'T1': 'Column2', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 231, 'step': 2700, 'unit': 'Column1', 'delay': 7, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 231, 'step': 3200, 'unit': 'Column2', 'delay': 7, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 231, 'step': 3600, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 231, 'graphs': {'PC': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'Granger': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1', 'Reactor>Mixer'], 'onset': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'vote': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1']}}
+{'seed': 232, 'step': 101, 'unit': 'Mixer', 'delay': 10, 'T1': 'Reactor', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 232, 'step': 300, 'unit': 'Reactor', 'delay': 14, 'T1': 'Column1', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 232, 'step': 600, 'unit': 'Column1', 'delay': 7, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 232, 'step': 900, 'unit': 'Column2', 'delay': 7, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 232, 'step': 1200, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 232, 'step': 1500, 'unit': 'Column2', 'delay': 4, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 232, 'step': 1800, 'unit': 'Column2|Mixer', 'delay': 3, 'T1': 'Mixer', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 232, 'step': 2200, 'unit': 'Reactor', 'delay': 13, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 232, 'step': 2700, 'unit': 'Column1', 'delay': 7, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 232, 'step': 3200, 'unit': 'Column2', 'delay': 9, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 232, 'step': 3600, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 232, 'graphs': {'PC': ['Mixer>Reactor', 'Reactor>Column1'], 'Granger': ['Column1>Column2', 'Mixer>Column1', 'Mixer>Reactor', 'Reactor>Column1', 'Reactor>Mixer'], 'onset': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'vote': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1']}}
+{'seed': 233, 'step': 101, 'unit': 'Mixer', 'delay': 6, 'T1': 'Reactor', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 233, 'step': 300, 'unit': 'Reactor', 'delay': 13, 'T1': 'Column1', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 233, 'step': 600, 'unit': 'Column1', 'delay': 9, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 233, 'step': 900, 'unit': 'Column2', 'delay': 9, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 233, 'step': 1200, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 233, 'step': 1500, 'unit': 'Column2', 'delay': 4, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 233, 'step': 1800, 'unit': 'Column2|Mixer', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 233, 'step': 2200, 'unit': 'Reactor', 'delay': 13, 'T1': 'Column2', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 233, 'step': 2700, 'unit': 'Column1', 'delay': 8, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 233, 'step': 3200, 'unit': 'Column2', 'delay': 8, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 233, 'step': 3600, 'unit': 'Column1', 'delay': 4, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 233, 'graphs': {'PC': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'Granger': ['Column1>Column2', 'Column2>Reactor', 'Mixer>Reactor', 'Reactor>Column1'], 'onset': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'vote': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1']}}
+{'seed': 234, 'step': 101, 'unit': 'Mixer', 'delay': 12, 'T1': 'Reactor', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 234, 'step': 300, 'unit': 'Reactor', 'delay': 13, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 234, 'step': 600, 'unit': 'Column1', 'delay': 6, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 234, 'step': 900, 'unit': 'Column2', 'delay': 9, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 234, 'step': 1200, 'unit': 'Column1', 'delay': 8, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 234, 'step': 1500, 'unit': 'Column2', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 234, 'step': 1800, 'unit': 'Column2|Mixer', 'delay': 3, 'T1': 'Mixer', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 234, 'step': 2200, 'unit': 'Reactor', 'delay': 12, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 234, 'step': 2700, 'unit': 'Column1', 'delay': 7, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 234, 'step': 3200, 'unit': 'Column2', 'delay': 5, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 234, 'step': 3600, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 234, 'graphs': {'PC': ['Column1>Column2', 'Column2>Reactor', 'Mixer>Reactor', 'Reactor>Column1'], 'Granger': ['Column1>Column2', 'Column2>Column1', 'Mixer>Reactor', 'Reactor>Column1'], 'onset': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'vote': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1']}}
+{'seed': 235, 'step': 101, 'unit': 'Mixer', 'delay': 10, 'T1': 'Reactor', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 235, 'step': 300, 'unit': 'Reactor', 'delay': 11, 'T1': 'Reactor', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 235, 'step': 600, 'unit': 'Column1', 'delay': 8, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 235, 'step': 900, 'unit': 'Column2', 'delay': 9, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 235, 'step': 1200, 'unit': 'Column1', 'delay': 4, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 235, 'step': 1500, 'unit': 'Column2', 'delay': 2, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 235, 'step': 1800, 'unit': 'Column2|Mixer', 'delay': 2, 'T1': 'Reactor', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 235, 'step': 2200, 'unit': 'Reactor', 'delay': 12, 'T1': 'Column2', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 235, 'step': 2700, 'unit': 'Column1', 'delay': 8, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 235, 'step': 3200, 'unit': 'Column2', 'delay': 25, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 235, 'step': 3600, 'unit': 'Column1', 'delay': 4, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 235, 'graphs': {'PC': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'Granger': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1', 'Reactor>Column2'], 'onset': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'vote': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1']}}
+{'seed': 236, 'step': 101, 'unit': 'Mixer', 'delay': 3, 'T1': 'Mixer', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 236, 'step': 300, 'unit': 'Reactor', 'delay': 14, 'T1': 'Column1', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 236, 'step': 600, 'unit': 'Column1', 'delay': 6, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 236, 'step': 900, 'unit': 'Column2', 'delay': 8, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 236, 'step': 1200, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 236, 'step': 1500, 'unit': 'Column2', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 236, 'step': 1800, 'unit': 'Column2|Mixer', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 236, 'step': 2200, 'unit': 'Reactor', 'delay': 13, 'T1': 'Column2', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 236, 'step': 2700, 'unit': 'Column1', 'delay': 8, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 236, 'step': 3200, 'unit': 'Column2', 'delay': 10, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 236, 'step': 3600, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 236, 'graphs': {'PC': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'Granger': ['Column1>Column2', 'Column2>Column1', 'Mixer>Reactor', 'Reactor>Column1'], 'onset': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'vote': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1']}}
+{'seed': 237, 'step': 101, 'unit': 'Mixer', 'delay': 10, 'T1': 'Reactor', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 237, 'step': 300, 'unit': 'Reactor', 'delay': 13, 'T1': 'Reactor', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 237, 'step': 600, 'unit': 'Column1', 'delay': 8, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 237, 'step': 900, 'unit': 'Column2', 'delay': 9, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 237, 'step': 1200, 'unit': 'Column1', 'delay': 4, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 237, 'step': 1500, 'unit': 'Column2', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 237, 'step': 1800, 'unit': 'Column2|Mixer', 'delay': 4, 'T1': 'Reactor', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 237, 'step': 2200, 'unit': 'Reactor', 'delay': 13, 'T1': 'Column2', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 237, 'step': 2700, 'unit': 'Column1', 'delay': 8, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 237, 'step': 3200, 'unit': 'Column2', 'delay': 8, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 237, 'step': 3600, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 237, 'graphs': {'PC': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'Granger': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1', 'Reactor>Column2'], 'onset': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'vote': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1']}}
+{'seed': 238, 'step': 101, 'unit': 'Mixer', 'delay': 11, 'T1': 'Reactor', 'T3pc': 'Reactor', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 238, 'step': 300, 'unit': 'Reactor', 'delay': 14, 'T1': 'Column1', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 238, 'step': 600, 'unit': 'Column1', 'delay': 8, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 238, 'step': 900, 'unit': 'Column2', 'delay': 6, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 238, 'step': 1200, 'unit': 'Column1', 'delay': 2, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 238, 'step': 1500, 'unit': 'Column2', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 238, 'step': 1800, 'unit': 'Column2|Mixer', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Reactor', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 238, 'step': 2200, 'unit': 'Reactor', 'delay': 13, 'T1': 'Column2', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 238, 'step': 2700, 'unit': 'Column1', 'delay': 4, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 238, 'step': 3200, 'unit': 'Column2', 'delay': 6, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 238, 'step': 3600, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 238, 'graphs': {'PC': ['Column1>Column2', 'Reactor>Column1'], 'Granger': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'onset': ['Column1>Column2', 'Mixer>Column1', 'Reactor>Column1'], 'vote': ['Column1>Column2', 'Reactor>Column1']}}
+{'seed': 239, 'step': 101, 'unit': 'Mixer', 'delay': 5, 'T1': 'Reactor', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 239, 'step': 300, 'unit': 'Reactor', 'delay': 13, 'T1': 'Reactor', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 239, 'step': 600, 'unit': 'Column1', 'delay': 8, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 239, 'step': 900, 'unit': 'Column2', 'delay': 8, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 239, 'step': 1200, 'unit': 'Column1', 'delay': 4, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 239, 'step': 1500, 'unit': 'Column2', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 239, 'step': 1800, 'unit': 'Column2|Mixer', 'delay': 3, 'T1': 'Column2', 'T3pc': 'Mixer', 'T3final': 'Mixer', 'T3true': 'Mixer'}
+{'seed': 239, 'step': 2200, 'unit': 'Reactor', 'delay': 12, 'T1': 'Column2', 'T3pc': 'Reactor', 'T3final': 'Reactor', 'T3true': 'Reactor'}
+{'seed': 239, 'step': 2700, 'unit': 'Column1', 'delay': 7, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 239, 'step': 3200, 'unit': 'Column2', 'delay': 9, 'T1': 'Column2', 'T3pc': 'Column2', 'T3final': 'Column2', 'T3true': 'Column2'}
+{'seed': 239, 'step': 3600, 'unit': 'Column1', 'delay': 3, 'T1': 'Column1', 'T3pc': 'Column1', 'T3final': 'Column1', 'T3true': 'Column1'}
+{'seed': 239, 'graphs': {'PC': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'Granger': ['Column1>Column2', 'Column2>Column1', 'Mixer>Reactor', 'Reactor>Column1'], 'onset': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1'], 'vote': ['Column1>Column2', 'Mixer>Reactor', 'Reactor>Column1']}}

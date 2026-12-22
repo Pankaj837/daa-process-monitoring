@@ -1,0 +1,7 @@
+seed,events detected,median delay (min),false alarm rate (normal),consensus graph,graph = flowsheet,Task 1 rRBC,Task 3 (consensus),Task 3 (bootstrap),Task 3 (true graph),combined = flowsheet,Task 3 (combined),Task 3 (combined + onset),"Task 3 (onset, no graph)",onset graph = flowsheet,Task 3 (onset graph + onset),Task 3 (consensus + onset),vote = flowsheet,Task 3 (vote + onset)
+42,11/11,8,0.0025,"Reactor->Column1, Column1->Column2, Column2->Reactor",False,7/11,9/11,9/11,11/11,True,11/11,11/11,11/11,True,11/11,11/11,True,11/11
+1,11/11,7,0.0025,"Mixer->Reactor, Reactor->Column1, Column1->Column2",True,8/11,11/11,10/11,11/11,True,11/11,11/11,11/11,True,11/11,11/11,True,11/11
+2,11/11,7,0.0025,"Mixer->Reactor, Reactor->Column1, Column1->Column2",True,9/11,11/11,11/11,11/11,True,11/11,11/11,11/11,True,11/11,11/11,True,11/11
+3,11/11,7,0.0025,"Mixer->Reactor, Reactor->Column1, Column1->Column2",True,9/11,11/11,11/11,11/11,True,11/11,11/11,11/11,True,11/11,11/11,True,11/11
+4,11/11,8,0.0025,"Mixer->Reactor, Reactor->Column1, Column1->Column2",True,8/11,10/11,10/11,10/11,True,10/11,10/11,11/11,False,10/11,10/11,True,10/11
+5,11/11,8,0.0025,Reactor->Column1,False,9/11,9/11,11/11,11/11,False,10/11,11/11,11/11,True,11/11,11/11,True,11/11

@@ -1,0 +1,21 @@
+seed 100: {'det': 11, 'T1': 8, 'T3 consensus': 9, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 10, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 1, 'n': 11}
+seed 101: {'det': 11, 'T1': 9, 'T3 consensus': 10, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 10, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 1, 'n': 11}
+seed 102: {'det': 11, 'T1': 8, 'T3 consensus': 9, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 1, 'n': 11}
+seed 103: {'det': 11, 'T1': 8, 'T3 consensus': 10, 'T3 combined': 10, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 0, 'n': 11}
+seed 104: {'det': 11, 'T1': 9, 'T3 consensus': 11, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 1, 'comb=flow': 1, 'n': 11}
+seed 105: {'det': 11, 'T1': 9, 'T3 consensus': 10, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 0, 'n': 11}
+seed 106: {'det': 11, 'T1': 9, 'T3 consensus': 11, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 1, 'comb=flow': 1, 'n': 11}
+seed 107: {'det': 11, 'T1': 8, 'T3 consensus': 11, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 1, 'comb=flow': 1, 'n': 11}
+seed 108: {'det': 11, 'T1': 7, 'T3 consensus': 9, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 10, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 0, 'n': 11}
+seed 109: {'det': 11, 'T1': 9, 'T3 consensus': 10, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 1, 'n': 11}
+seed 110: {'det': 11, 'T1': 8, 'T3 consensus': 10, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 1, 'n': 11}
+seed 111: {'det': 11, 'T1': 8, 'T3 consensus': 11, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 1, 'comb=flow': 1, 'n': 11}
+seed 112: {'det': 11, 'T1': 8, 'T3 consensus': 11, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 1, 'comb=flow': 1, 'n': 11}
+seed 113: {'det': 11, 'T1': 9, 'T3 consensus': 9, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 10, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 1, 'n': 11}
+seed 114: {'det': 11, 'T1': 8, 'T3 consensus': 11, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 1, 'comb=flow': 1, 'n': 11}
+seed 115: {'det': 11, 'T1': 8, 'T3 consensus': 9, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 1, 'n': 11}
+seed 116: {'det': 11, 'T1': 8, 'T3 consensus': 11, 'T3 combined': 9, 'T3 comb+onset': 10, 'T3 onset only': 10, 'T3 true graph': 11, 'pc=flow': 1, 'comb=flow': 0, 'n': 11}
+seed 117: {'det': 11, 'T1': 8, 'T3 consensus': 9, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 1, 'n': 11}
+seed 118: {'det': 11, 'T1': 7, 'T3 consensus': 11, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 1, 'comb=flow': 1, 'n': 11}
+seed 119: {'det': 11, 'T1': 8, 'T3 consensus': 9, 'T3 combined': 11, 'T3 comb+onset': 11, 'T3 onset only': 11, 'T3 true graph': 11, 'pc=flow': 0, 'comb=flow': 1, 'n': 11}
+TOTALS over 20 seeds: {'det': 220, 'T1': 164, 'T3 consensus': 201, 'T3 combined': 217, 'T3 comb+onset': 219, 'T3 onset only': 215, 'T3 true graph': 220, 'pc=flow': 8, 'comb=flow': 16, 'n': 220}

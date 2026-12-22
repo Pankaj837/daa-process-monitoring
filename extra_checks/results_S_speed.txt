@@ -1,0 +1,9 @@
+onset window ends  0 min after detection: 66/66  misses []
+onset window ends  3 min after detection: 66/66  misses []
+onset window ends  5 min after detection: 66/66  misses []
+onset window ends 10 min after detection: 66/66  misses []
+onset window ends 15 min after detection: 66/66  misses []
+onset window ends 30 min after detection: 66/66  misses []
+seed 4 combined graph: [('Column1', 'Column2'), ('Mixer', 'Reactor'), ('Reactor', 'Column1')]
+  event 1800 (Column2|Mixer) graph rule -> Mixer, onset-only -> Column2; anomalous ['Mixer', 'Reactor', 'Column1', 'Column2']; local index/limit {'Mixer': np.float64(11.4), 'Reactor': np.float64(14.9), 'Column1': np.float64(2.5), 'Column2': np.float64(15.5)}; onsets {'Mixer': np.int64(-7), 'Reactor': np.int64(-6), 'Column1': np.int64(-2), 'Column2': np.int64(-9)}; rRBC {'Mixer': np.float64(0.18), 'Reactor': np.float64(0.51), 'Column1': np.float64(0.04), 'Column2': np.float64(0.27)}
+  event 3200 (Column2) graph rule -> Mixer, onset-only -> Column2; anomalous ['Mixer', 'Column2']; local index/limit {'Mixer': np.float64(1.0), 'Reactor': np.float64(0.6), 'Column1': np.float64(0.5), 'Column2': np.float64(3.4)}; onsets {'Mixer': np.float64(inf), 'Column2': np.int64(-9)}; rRBC {'Mixer': np.float64(0.19), 'Reactor': np.float64(0.22), 'Column1': np.float64(0.07), 'Column2': np.float64(0.53)}

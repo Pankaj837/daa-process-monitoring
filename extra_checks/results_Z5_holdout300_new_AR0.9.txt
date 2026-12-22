@@ -1,0 +1,21 @@
+AR=0.9 med3 dv 300 {'det': 9, 'extra': 2, 'delay': 9.0, 'far': 0.0, 'n': 9, 'T1': 4, 'T3pc': 6, 'T3pc_on': 7, 'T3final': 7, 'T3vote_rrbc': 6, 'T3onset': 7, 'T3true': 7, 'pcflow': 0, 'ogflow': 0, 'vflow': 0}
+AR=0.9 med3 dv 301 {'det': 9, 'extra': 3, 'delay': 9.0, 'far': 0.0, 'n': 9, 'T1': 4, 'T3pc': 7, 'T3pc_on': 8, 'T3final': 8, 'T3vote_rrbc': 7, 'T3onset': 8, 'T3true': 9, 'pcflow': 0, 'ogflow': 0, 'vflow': 0}
+AR=0.9 med3 dv 302 {'det': 9, 'extra': 3, 'delay': 10.0, 'far': 0.0, 'n': 9, 'T1': 5, 'T3pc': 8, 'T3pc_on': 8, 'T3final': 8, 'T3vote_rrbc': 8, 'T3onset': 8, 'T3true': 8, 'pcflow': 1, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 303 {'det': 9, 'extra': 4, 'delay': 9.0, 'far': 0.0, 'n': 9, 'T1': 4, 'T3pc': 7, 'T3pc_on': 7, 'T3final': 7, 'T3vote_rrbc': 7, 'T3onset': 7, 'T3true': 7, 'pcflow': 1, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 304 {'det': 9, 'extra': 1, 'delay': 9.0, 'far': 0.0, 'n': 9, 'T1': 5, 'T3pc': 6, 'T3pc_on': 7, 'T3final': 7, 'T3vote_rrbc': 6, 'T3onset': 7, 'T3true': 8, 'pcflow': 0, 'ogflow': 0, 'vflow': 0}
+AR=0.9 med3 dv 305 {'det': 9, 'extra': 3, 'delay': 9.0, 'far': 0.0, 'n': 9, 'T1': 5, 'T3pc': 7, 'T3pc_on': 8, 'T3final': 8, 'T3vote_rrbc': 8, 'T3onset': 8, 'T3true': 8, 'pcflow': 0, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 306 {'det': 8, 'extra': 5, 'delay': 9.0, 'far': 0.0, 'n': 8, 'T1': 6, 'T3pc': 8, 'T3pc_on': 8, 'T3final': 8, 'T3vote_rrbc': 8, 'T3onset': 6, 'T3true': 8, 'pcflow': 1, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 307 {'det': 9, 'extra': 1, 'delay': 10.0, 'far': 0.0, 'n': 9, 'T1': 5, 'T3pc': 7, 'T3pc_on': 8, 'T3final': 9, 'T3vote_rrbc': 9, 'T3onset': 8, 'T3true': 9, 'pcflow': 0, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 308 {'det': 8, 'extra': 3, 'delay': 10.5, 'far': 0.0, 'n': 8, 'T1': 4, 'T3pc': 5, 'T3pc_on': 6, 'T3final': 6, 'T3vote_rrbc': 5, 'T3onset': 6, 'T3true': 7, 'pcflow': 0, 'ogflow': 0, 'vflow': 0}
+AR=0.9 med3 dv 309 {'det': 9, 'extra': 4, 'delay': 9.0, 'far': 0.0, 'n': 9, 'T1': 5, 'T3pc': 7, 'T3pc_on': 8, 'T3final': 9, 'T3vote_rrbc': 9, 'T3onset': 8, 'T3true': 9, 'pcflow': 0, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 310 {'det': 9, 'extra': 3, 'delay': 8.0, 'far': 0.0, 'n': 9, 'T1': 4, 'T3pc': 7, 'T3pc_on': 9, 'T3final': 9, 'T3vote_rrbc': 7, 'T3onset': 8, 'T3true': 9, 'pcflow': 0, 'ogflow': 0, 'vflow': 0}
+AR=0.9 med3 dv 311 {'det': 9, 'extra': 2, 'delay': 9.0, 'far': 0.0, 'n': 9, 'T1': 6, 'T3pc': 8, 'T3pc_on': 9, 'T3final': 9, 'T3vote_rrbc': 9, 'T3onset': 9, 'T3true': 9, 'pcflow': 0, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 312 {'det': 9, 'extra': 3, 'delay': 11.0, 'far': 0.0, 'n': 9, 'T1': 5, 'T3pc': 8, 'T3pc_on': 8, 'T3final': 8, 'T3vote_rrbc': 8, 'T3onset': 8, 'T3true': 8, 'pcflow': 0, 'ogflow': 0, 'vflow': 0}
+AR=0.9 med3 dv 313 {'det': 8, 'extra': 3, 'delay': 10.0, 'far': 0.0, 'n': 8, 'T1': 4, 'T3pc': 7, 'T3pc_on': 7, 'T3final': 7, 'T3vote_rrbc': 7, 'T3onset': 6, 'T3true': 7, 'pcflow': 1, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 314 {'det': 9, 'extra': 3, 'delay': 9.0, 'far': 0.0, 'n': 9, 'T1': 4, 'T3pc': 8, 'T3pc_on': 8, 'T3final': 8, 'T3vote_rrbc': 8, 'T3onset': 9, 'T3true': 8, 'pcflow': 1, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 315 {'det': 8, 'extra': 3, 'delay': 10.0, 'far': 0.0, 'n': 8, 'T1': 5, 'T3pc': 8, 'T3pc_on': 8, 'T3final': 8, 'T3vote_rrbc': 8, 'T3onset': 7, 'T3true': 8, 'pcflow': 1, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 316 {'det': 9, 'extra': 2, 'delay': 9.0, 'far': 0.0, 'n': 9, 'T1': 5, 'T3pc': 8, 'T3pc_on': 8, 'T3final': 8, 'T3vote_rrbc': 8, 'T3onset': 8, 'T3true': 8, 'pcflow': 1, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 317 {'det': 9, 'extra': 2, 'delay': 9.0, 'far': 0.0, 'n': 9, 'T1': 5, 'T3pc': 7, 'T3pc_on': 8, 'T3final': 8, 'T3vote_rrbc': 8, 'T3onset': 8, 'T3true': 8, 'pcflow': 0, 'ogflow': 0, 'vflow': 1}
+AR=0.9 med3 dv 318 {'det': 8, 'extra': 3, 'delay': 11.0, 'far': 0.0, 'n': 8, 'T1': 4, 'T3pc': 6, 'T3pc_on': 8, 'T3final': 8, 'T3vote_rrbc': 8, 'T3onset': 7, 'T3true': 8, 'pcflow': 0, 'ogflow': 1, 'vflow': 1}
+AR=0.9 med3 dv 319 {'det': 8, 'extra': 4, 'delay': 9.0, 'far': 0.0, 'n': 8, 'T1': 3, 'T3pc': 5, 'T3pc_on': 5, 'T3final': 7, 'T3vote_rrbc': 7, 'T3onset': 5, 'T3true': 7, 'pcflow': 0, 'ogflow': 0, 'vflow': 1}
+== AR=0.9 med3 dv seeds 300..319 (20): detected 174/220 extra 57 delay 9  T1 92/174  T3 PC 140/174  T3 final 157/174  T3 true 160/174  vote=flow 14/20

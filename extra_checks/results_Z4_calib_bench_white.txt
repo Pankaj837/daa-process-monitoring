@@ -1,0 +1,139 @@
+{'det': 11, 'extra': 1, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 42, 'pre': 'none', 'lim': 'emp', 'cl': 0.3512369208301831, 'meanC': 0.23107536691368413}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 42, 'pre': 'none', 'lim': 'mom', 'cl': 0.3557196769325365, 'meanC': 0.23107536691368413}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 42, 'pre': 'none', 'lim': 'ar', 'cl': 0.38171302610374924, 'meanC': 0.23107536691368413}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 42, 'pre': 'none', 'lim': 'dv', 'cl': 0.3823083876487923, 'meanC': 0.23107536691368413}
+{'det': 11, 'extra': 1, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 42, 'pre': 'med3', 'lim': 'emp', 'cl': 0.359319725487685, 'meanC': 0.24305201078353914}
+{'det': 11, 'extra': 1, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 42, 'pre': 'med3', 'lim': 'mom', 'cl': 0.36415120686964386, 'meanC': 0.24305201078353914}
+{'det': 11, 'extra': 0, 'delay': 9.0, 'kind': 'white', 'data': 'real', 'seed': 42, 'pre': 'med3', 'lim': 'ar', 'cl': 0.477237767564174, 'meanC': 0.24305201078353914}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 42, 'pre': 'med3', 'lim': 'dv', 'cl': 0.40236318047473635, 'meanC': 0.24305201078353914}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 1, 'pre': 'none', 'lim': 'emp', 'cl': 0.3662894000876467, 'meanC': 0.22489337307891888}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 1, 'pre': 'none', 'lim': 'mom', 'cl': 0.3453461789965992, 'meanC': 0.22489337307891888}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 1, 'pre': 'none', 'lim': 'ar', 'cl': 0.3626056935442785, 'meanC': 0.22489337307891888}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 1, 'pre': 'none', 'lim': 'dv', 'cl': 0.35594554145061497, 'meanC': 0.22489337307891888}
+{'det': 11, 'extra': 2, 'delay': 6.0, 'kind': 'white', 'data': 'real', 'seed': 1, 'pre': 'med3', 'lim': 'emp', 'cl': 0.3359638657529548, 'meanC': 0.23347062499126034}
+{'det': 11, 'extra': 0, 'delay': 6.0, 'kind': 'white', 'data': 'real', 'seed': 1, 'pre': 'med3', 'lim': 'mom', 'cl': 0.3474285527958564, 'meanC': 0.23347062499126034}
+{'det': 10, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 1, 'pre': 'med3', 'lim': 'ar', 'cl': 0.4598560854822046, 'meanC': 0.23347062499126034}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 1, 'pre': 'med3', 'lim': 'dv', 'cl': 0.37891146064646375, 'meanC': 0.23347062499126034}
+{'det': 11, 'extra': 1, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 2, 'pre': 'none', 'lim': 'emp', 'cl': 0.34769886309383746, 'meanC': 0.2338797390874384}
+{'det': 11, 'extra': 1, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 2, 'pre': 'none', 'lim': 'mom', 'cl': 0.35743255889900305, 'meanC': 0.2338797390874384}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 2, 'pre': 'none', 'lim': 'ar', 'cl': 0.39177935337090375, 'meanC': 0.2338797390874384}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 2, 'pre': 'none', 'lim': 'dv', 'cl': 0.3897167715615879, 'meanC': 0.2338797390874384}
+{'det': 11, 'extra': 2, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 2, 'pre': 'med3', 'lim': 'emp', 'cl': 0.37595936545135245, 'meanC': 0.2510457976560709}
+{'det': 11, 'extra': 2, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 2, 'pre': 'med3', 'lim': 'mom', 'cl': 0.3934820390871875, 'meanC': 0.2510457976560709}
+{'det': 11, 'extra': 0, 'delay': 9.0, 'kind': 'white', 'data': 'real', 'seed': 2, 'pre': 'med3', 'lim': 'ar', 'cl': 0.5015003225513972, 'meanC': 0.2510457976560709}
+{'det': 11, 'extra': 2, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 2, 'pre': 'med3', 'lim': 'dv', 'cl': 0.41849432212134735, 'meanC': 0.2510457976560709}
+{'det': 11, 'extra': 1, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 3, 'pre': 'none', 'lim': 'emp', 'cl': 0.33513134839624176, 'meanC': 0.23611942458467058}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 3, 'pre': 'none', 'lim': 'mom', 'cl': 0.3655480075459385, 'meanC': 0.23611942458467058}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 3, 'pre': 'none', 'lim': 'ar', 'cl': 0.3775738020234472, 'meanC': 0.23611942458467058}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 3, 'pre': 'none', 'lim': 'dv', 'cl': 0.37861155384308576, 'meanC': 0.23611942458467058}
+{'det': 11, 'extra': 2, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 3, 'pre': 'med3', 'lim': 'emp', 'cl': 0.3453203322257181, 'meanC': 0.24448202181682238}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 3, 'pre': 'med3', 'lim': 'mom', 'cl': 0.37054128700635747, 'meanC': 0.24448202181682238}
+{'det': 11, 'extra': 0, 'delay': 9.0, 'kind': 'white', 'data': 'real', 'seed': 3, 'pre': 'med3', 'lim': 'ar', 'cl': 0.4648765208753091, 'meanC': 0.24448202181682238}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 3, 'pre': 'med3', 'lim': 'dv', 'cl': 0.3936555726336919, 'meanC': 0.24448202181682238}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 4, 'pre': 'none', 'lim': 'emp', 'cl': 0.3594119725977447, 'meanC': 0.24344238308276003}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 4, 'pre': 'none', 'lim': 'mom', 'cl': 0.36031041133287284, 'meanC': 0.24344238308276003}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 4, 'pre': 'none', 'lim': 'ar', 'cl': 0.40173621559804157, 'meanC': 0.24344238308276003}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 4, 'pre': 'none', 'lim': 'dv', 'cl': 0.4059479685458114, 'meanC': 0.24344238308276003}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 4, 'pre': 'med3', 'lim': 'emp', 'cl': 0.36666160996762764, 'meanC': 0.2546845373148588}
+{'det': 11, 'extra': 0, 'delay': 9.0, 'kind': 'white', 'data': 'real', 'seed': 4, 'pre': 'med3', 'lim': 'mom', 'cl': 0.3944801117437879, 'meanC': 0.2546845373148588}
+{'det': 11, 'extra': 0, 'delay': 9.0, 'kind': 'white', 'data': 'real', 'seed': 4, 'pre': 'med3', 'lim': 'ar', 'cl': 0.504985866204231, 'meanC': 0.2546845373148588}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 4, 'pre': 'med3', 'lim': 'dv', 'cl': 0.42928110806849, 'meanC': 0.2546845373148588}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 5, 'pre': 'none', 'lim': 'emp', 'cl': 0.38064287030273086, 'meanC': 0.23878382325487815}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 5, 'pre': 'none', 'lim': 'mom', 'cl': 0.38565495415126005, 'meanC': 0.23878382325487815}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 5, 'pre': 'none', 'lim': 'ar', 'cl': 0.39190147875262893, 'meanC': 0.23878382325487815}
+{'det': 11, 'extra': 0, 'delay': 7.0, 'kind': 'white', 'data': 'real', 'seed': 5, 'pre': 'none', 'lim': 'dv', 'cl': 0.39083370928319966, 'meanC': 0.23878382325487815}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 5, 'pre': 'med3', 'lim': 'emp', 'cl': 0.40154931298596114, 'meanC': 0.2545504455956017}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 5, 'pre': 'med3', 'lim': 'mom', 'cl': 0.3970301269352872, 'meanC': 0.2545504455956017}
+{'det': 11, 'extra': 0, 'delay': 10.0, 'kind': 'white', 'data': 'real', 'seed': 5, 'pre': 'med3', 'lim': 'ar', 'cl': 0.48755320611908676, 'meanC': 0.2545504455956017}
+{'det': 11, 'extra': 0, 'delay': 8.0, 'kind': 'white', 'data': 'real', 'seed': 5, 'pre': 'med3', 'lim': 'dv', 'cl': 0.41883165936717787, 'meanC': 0.2545504455956017}
+{'fev': 1, 'exc': 0.0007751937984496124, 'kind': 'white', 'data': 'flat', 'seed': 1000, 'pre': 'none', 'lim': 'emp', 'cl': 0.35966737390912557, 'meanC': 0.23407473669175316}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1000, 'pre': 'none', 'lim': 'mom', 'cl': 0.3815579014949012, 'meanC': 0.23407473669175316}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1000, 'pre': 'none', 'lim': 'ar', 'cl': 0.3751982546261849, 'meanC': 0.23407473669175316}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1000, 'pre': 'none', 'lim': 'dv', 'cl': 0.3735713528936345, 'meanC': 0.23407473669175316}
+{'fev': 1, 'exc': 0.0020671834625322996, 'kind': 'white', 'data': 'flat', 'seed': 1000, 'pre': 'med3', 'lim': 'emp', 'cl': 0.3587909626664948, 'meanC': 0.24210758869497118}
+{'fev': 0, 'exc': 0.0005167958656330749, 'kind': 'white', 'data': 'flat', 'seed': 1000, 'pre': 'med3', 'lim': 'mom', 'cl': 0.3844714522996069, 'meanC': 0.24210758869497118}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1000, 'pre': 'med3', 'lim': 'ar', 'cl': 0.4678234085764283, 'meanC': 0.24210758869497118}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1000, 'pre': 'med3', 'lim': 'dv', 'cl': 0.38819540258060314, 'meanC': 0.24210758869497118}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1001, 'pre': 'none', 'lim': 'emp', 'cl': 0.3585688543515102, 'meanC': 0.24124000362403145}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1001, 'pre': 'none', 'lim': 'mom', 'cl': 0.37234790018582353, 'meanC': 0.24124000362403145}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1001, 'pre': 'none', 'lim': 'ar', 'cl': 0.38176476979358853, 'meanC': 0.24124000362403145}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1001, 'pre': 'none', 'lim': 'dv', 'cl': 0.38441108594208045, 'meanC': 0.24124000362403145}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1001, 'pre': 'med3', 'lim': 'emp', 'cl': 0.3757817471685637, 'meanC': 0.25548199507925146}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1001, 'pre': 'med3', 'lim': 'mom', 'cl': 0.40679400704484914, 'meanC': 0.25548199507925146}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1001, 'pre': 'med3', 'lim': 'ar', 'cl': 0.486710291466232, 'meanC': 0.25548199507925146}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1001, 'pre': 'med3', 'lim': 'dv', 'cl': 0.41377321239413434, 'meanC': 0.25548199507925146}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1002, 'pre': 'none', 'lim': 'emp', 'cl': 0.4164992690168721, 'meanC': 0.23441567322118673}
+{'fev': 0, 'exc': 0.00025839793281653745, 'kind': 'white', 'data': 'flat', 'seed': 1002, 'pre': 'none', 'lim': 'mom', 'cl': 0.38763544602089295, 'meanC': 0.23441567322118673}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1002, 'pre': 'none', 'lim': 'ar', 'cl': 0.3910352360897914, 'meanC': 0.23441567322118673}
+{'fev': 0, 'exc': 0.00025839793281653745, 'kind': 'white', 'data': 'flat', 'seed': 1002, 'pre': 'none', 'lim': 'dv', 'cl': 0.3855877515156949, 'meanC': 0.23441567322118673}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1002, 'pre': 'med3', 'lim': 'emp', 'cl': 0.42613996247533825, 'meanC': 0.24507212492862904}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1002, 'pre': 'med3', 'lim': 'mom', 'cl': 0.393930090988038, 'meanC': 0.24507212492862904}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1002, 'pre': 'med3', 'lim': 'ar', 'cl': 0.4919219552760758, 'meanC': 0.24507212492862904}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1002, 'pre': 'med3', 'lim': 'dv', 'cl': 0.40855862043745106, 'meanC': 0.24507212492862904}
+{'fev': 0, 'exc': 0.0031007751937984496, 'kind': 'white', 'data': 'flat', 'seed': 1003, 'pre': 'none', 'lim': 'emp', 'cl': 0.3147959668764255, 'meanC': 0.2257213907196291}
+{'fev': 0, 'exc': 0.0010335917312661498, 'kind': 'white', 'data': 'flat', 'seed': 1003, 'pre': 'none', 'lim': 'mom', 'cl': 0.3287274616394714, 'meanC': 0.2257213907196291}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1003, 'pre': 'none', 'lim': 'ar', 'cl': 0.37111038568447474, 'meanC': 0.2257213907196291}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1003, 'pre': 'none', 'lim': 'dv', 'cl': 0.35874918385560783, 'meanC': 0.2257213907196291}
+{'fev': 2, 'exc': 0.00516795865633075, 'kind': 'white', 'data': 'flat', 'seed': 1003, 'pre': 'med3', 'lim': 'emp', 'cl': 0.32548158302668057, 'meanC': 0.23793367568790796}
+{'fev': 0, 'exc': 0.0007751937984496124, 'kind': 'white', 'data': 'flat', 'seed': 1003, 'pre': 'med3', 'lim': 'mom', 'cl': 0.35384270482609054, 'meanC': 0.23793367568790796}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1003, 'pre': 'med3', 'lim': 'ar', 'cl': 0.4598386644059959, 'meanC': 0.23793367568790796}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1003, 'pre': 'med3', 'lim': 'dv', 'cl': 0.377997507157829, 'meanC': 0.23793367568790796}
+{'fev': 0, 'exc': 0.0020671834625322996, 'kind': 'white', 'data': 'flat', 'seed': 1004, 'pre': 'none', 'lim': 'emp', 'cl': 0.31911138453697957, 'meanC': 0.2318689228481874}
+{'fev': 0, 'exc': 0.0005167958656330749, 'kind': 'white', 'data': 'flat', 'seed': 1004, 'pre': 'none', 'lim': 'mom', 'cl': 0.34316692421964695, 'meanC': 0.2318689228481874}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1004, 'pre': 'none', 'lim': 'ar', 'cl': 0.38272075941783695, 'meanC': 0.2318689228481874}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1004, 'pre': 'none', 'lim': 'dv', 'cl': 0.37213896956846987, 'meanC': 0.2318689228481874}
+{'fev': 1, 'exc': 0.004651162790697674, 'kind': 'white', 'data': 'flat', 'seed': 1004, 'pre': 'med3', 'lim': 'emp', 'cl': 0.33730036860520113, 'meanC': 0.24250401468166505}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1004, 'pre': 'med3', 'lim': 'mom', 'cl': 0.36118495531643446, 'meanC': 0.24250401468166505}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1004, 'pre': 'med3', 'lim': 'ar', 'cl': 0.4725863471316919, 'meanC': 0.24250401468166505}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1004, 'pre': 'med3', 'lim': 'dv', 'cl': 0.38612781815727676, 'meanC': 0.24250401468166505}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1005, 'pre': 'none', 'lim': 'emp', 'cl': 0.367845808947002, 'meanC': 0.2399472386720356}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1005, 'pre': 'none', 'lim': 'mom', 'cl': 0.36216729916671925, 'meanC': 0.2399472386720356}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1005, 'pre': 'none', 'lim': 'ar', 'cl': 0.38592220737446, 'meanC': 0.2399472386720356}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1005, 'pre': 'none', 'lim': 'dv', 'cl': 0.39770446365914863, 'meanC': 0.2399472386720356}
+{'fev': 0, 'exc': 0.00025839793281653745, 'kind': 'white', 'data': 'flat', 'seed': 1005, 'pre': 'med3', 'lim': 'emp', 'cl': 0.35326905558954635, 'meanC': 0.2528811042078375}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1005, 'pre': 'med3', 'lim': 'mom', 'cl': 0.3716984371809232, 'meanC': 0.2528811042078375}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1005, 'pre': 'med3', 'lim': 'ar', 'cl': 0.4851604312725351, 'meanC': 0.2528811042078375}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1005, 'pre': 'med3', 'lim': 'dv', 'cl': 0.4216838019872676, 'meanC': 0.2528811042078375}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1006, 'pre': 'none', 'lim': 'emp', 'cl': 0.38278347015339864, 'meanC': 0.23835801072646107}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1006, 'pre': 'none', 'lim': 'mom', 'cl': 0.37052535057013203, 'meanC': 0.23835801072646107}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1006, 'pre': 'none', 'lim': 'ar', 'cl': 0.3729840865925704, 'meanC': 0.23835801072646107}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1006, 'pre': 'none', 'lim': 'dv', 'cl': 0.38026226367639987, 'meanC': 0.23835801072646107}
+{'fev': 0, 'exc': 0.0018087855297157622, 'kind': 'white', 'data': 'flat', 'seed': 1006, 'pre': 'med3', 'lim': 'emp', 'cl': 0.3542942229101731, 'meanC': 0.2479248418084973}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1006, 'pre': 'med3', 'lim': 'mom', 'cl': 0.3734447735619779, 'meanC': 0.2479248418084973}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1006, 'pre': 'med3', 'lim': 'ar', 'cl': 0.4709434670931548, 'meanC': 0.2479248418084973}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1006, 'pre': 'med3', 'lim': 'dv', 'cl': 0.4032013412814699, 'meanC': 0.2479248418084973}
+{'fev': 0, 'exc': 0.0007751937984496124, 'kind': 'white', 'data': 'flat', 'seed': 1007, 'pre': 'none', 'lim': 'emp', 'cl': 0.33930011830763435, 'meanC': 0.23464000470590848}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1007, 'pre': 'none', 'lim': 'mom', 'cl': 0.34957035404603404, 'meanC': 0.23464000470590848}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1007, 'pre': 'none', 'lim': 'ar', 'cl': 0.3715716706825975, 'meanC': 0.23464000470590848}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1007, 'pre': 'none', 'lim': 'dv', 'cl': 0.37212602511421367, 'meanC': 0.23464000470590848}
+{'fev': 1, 'exc': 0.0010335917312661498, 'kind': 'white', 'data': 'flat', 'seed': 1007, 'pre': 'med3', 'lim': 'emp', 'cl': 0.3500867591371079, 'meanC': 0.24697144567871007}
+{'fev': 0, 'exc': 0.00025839793281653745, 'kind': 'white', 'data': 'flat', 'seed': 1007, 'pre': 'med3', 'lim': 'mom', 'cl': 0.3749544920450433, 'meanC': 0.24697144567871007}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1007, 'pre': 'med3', 'lim': 'ar', 'cl': 0.4759263611717602, 'meanC': 0.24697144567871007}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1007, 'pre': 'med3', 'lim': 'dv', 'cl': 0.3997145302656927, 'meanC': 0.24697144567871007}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1008, 'pre': 'none', 'lim': 'emp', 'cl': 0.37781470315357674, 'meanC': 0.24125879625165852}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1008, 'pre': 'none', 'lim': 'mom', 'cl': 0.38788822883179536, 'meanC': 0.24125879625165852}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1008, 'pre': 'none', 'lim': 'ar', 'cl': 0.3859601691459707, 'meanC': 0.24125879625165852}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1008, 'pre': 'none', 'lim': 'dv', 'cl': 0.38863528115172197, 'meanC': 0.24125879625165852}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1008, 'pre': 'med3', 'lim': 'emp', 'cl': 0.3742309755038002, 'meanC': 0.2532511626830284}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1008, 'pre': 'med3', 'lim': 'mom', 'cl': 0.40667019844393754, 'meanC': 0.2532511626830284}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1008, 'pre': 'med3', 'lim': 'ar', 'cl': 0.48397139731060546, 'meanC': 0.2532511626830284}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1008, 'pre': 'med3', 'lim': 'dv', 'cl': 0.407779072174877, 'meanC': 0.2532511626830284}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1009, 'pre': 'none', 'lim': 'emp', 'cl': 0.3671344557773705, 'meanC': 0.23752949019911535}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1009, 'pre': 'none', 'lim': 'mom', 'cl': 0.361783919523745, 'meanC': 0.23752949019911535}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1009, 'pre': 'none', 'lim': 'ar', 'cl': 0.3762662144000298, 'meanC': 0.23752949019911535}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1009, 'pre': 'none', 'lim': 'dv', 'cl': 0.38386648763155684, 'meanC': 0.23752949019911535}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1009, 'pre': 'med3', 'lim': 'emp', 'cl': 0.3989833625401461, 'meanC': 0.24901075575606182}
+{'fev': 1, 'exc': 0.0012919896640826874, 'kind': 'white', 'data': 'flat', 'seed': 1009, 'pre': 'med3', 'lim': 'mom', 'cl': 0.3695710671361071, 'meanC': 0.24901075575606182}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1009, 'pre': 'med3', 'lim': 'ar', 'cl': 0.4736080218736024, 'meanC': 0.24901075575606182}
+{'fev': 0, 'exc': 0.0, 'kind': 'white', 'data': 'flat', 'seed': 1009, 'pre': 'med3', 'lim': 'dv', 'cl': 0.40459533700569905, 'meanC': 0.24901075575606182}
+== white  (82 s)
+            det  extra  delay  false_events    exceed
+pre  lim                                            
+med3 ar   65.0    0.0    9.0           0.0  0.000000
+     dv   66.0    2.0    8.0           0.0  0.000000
+     emp  66.0    7.0    8.0           5.0  0.001499
+     mom  66.0    3.0    8.0           1.0  0.000284
+none ar   66.0    0.0    7.0           0.0  0.000000
+     dv   66.0    0.0    7.0           0.0  0.000026
+     emp  66.0    3.0    7.5           1.0  0.000672
+     mom  66.0    1.0    7.5           0.0  0.000181

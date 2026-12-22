@@ -1,0 +1,35 @@
+all (11 steps)                     seed 42: PC C1>C2, C2>Re, Re>C1            combined = flowsheet
+all (11 steps)                     seed  1: PC = flowsheet                    combined = flowsheet
+all (11 steps)                     seed  2: PC = flowsheet                    combined = flowsheet
+all (11 steps)                     seed  3: PC = flowsheet                    combined = flowsheet
+all (11 steps)                     seed  4: PC = flowsheet                    combined = flowsheet
+all (11 steps)                     seed  5: PC Re>C1                          combined C1>C2, C2>Re, Mi>Re, Re>C1
+== all (11 steps): PC consensus = flowsheet 4/6, combined = flowsheet 5/6, combined edge counts {('Reactor', 'Column1'): 6, ('Column1', 'Column2'): 6, ('Mixer', 'Reactor'): 6, ('Column2', 'Reactor'): 1}
+first half 0-1800 (6 steps)        seed 42: PC = flowsheet                    combined = flowsheet
+first half 0-1800 (6 steps)        seed  1: PC C1>C2                          combined = flowsheet
+first half 0-1800 (6 steps)        seed  2: PC C1>C2, Re>C1                   combined = flowsheet
+first half 0-1800 (6 steps)        seed  3: PC C1>C2, Re>C1                   combined = flowsheet
+first half 0-1800 (6 steps)        seed  4: PC = flowsheet                    combined = flowsheet
+first half 0-1800 (6 steps)        seed  5: PC C1>C2, Re>C1                   combined = flowsheet
+== first half 0-1800 (6 steps): PC consensus = flowsheet 2/6, combined = flowsheet 6/6, combined edge counts {('Reactor', 'Column1'): 6, ('Column1', 'Column2'): 6, ('Mixer', 'Reactor'): 6}
+second half 1800-4401 (5 steps)    seed 42: PC C1>C2, Re>C1                   combined C1>C2, Re>C1
+second half 1800-4401 (5 steps)    seed  1: PC C1>C2, Re>C1                   combined C1>C2, Re>C1
+second half 1800-4401 (5 steps)    seed  2: PC = flowsheet                    combined C1>C2, Re>C1
+second half 1800-4401 (5 steps)    seed  3: PC Re>C1                          combined C1>C2, Re>C1
+second half 1800-4401 (5 steps)    seed  4: PC C1>C2, Re>C1                   combined C1>C2, Re>C1
+second half 1800-4401 (5 steps)    seed  5: PC C1>C2, Re>C1                   combined C1>C2, Re>C1
+== second half 1800-4401 (5 steps): PC consensus = flowsheet 1/6, combined = flowsheet 0/6, combined edge counts {('Column1', 'Column2'): 6, ('Reactor', 'Column1'): 6}
+0-3000 (8 steps)                   seed 42: PC C1>C2, Re>C1                   combined = flowsheet
+0-3000 (8 steps)                   seed  1: PC = flowsheet                    combined = flowsheet
+0-3000 (8 steps)                   seed  2: PC C1>C2, Re>C1                   combined = flowsheet
+0-3000 (8 steps)                   seed  3: PC = flowsheet                    combined = flowsheet
+0-3000 (8 steps)                   seed  4: PC = flowsheet                    combined = flowsheet
+0-3000 (8 steps)                   seed  5: PC C1>C2, C2>Re, Re>C1            combined = flowsheet
+== 0-3000 (8 steps): PC consensus = flowsheet 3/6, combined = flowsheet 6/6, combined edge counts {('Reactor', 'Column1'): 6, ('Column1', 'Column2'): 6, ('Mixer', 'Reactor'): 6}
+1000-4401 (7 steps)                seed 42: PC C1>C2, Re>C1                   combined = flowsheet
+1000-4401 (7 steps)                seed  1: PC C1>C2, Re>C1                   combined = flowsheet
+1000-4401 (7 steps)                seed  2: PC C1>C2, Re>C1                   combined C1>C2, Re>C1
+1000-4401 (7 steps)                seed  3: PC C1>C2, Re>C1                   combined = flowsheet
+1000-4401 (7 steps)                seed  4: PC = flowsheet                    combined = flowsheet
+1000-4401 (7 steps)                seed  5: PC C1>C2, Re>C1                   combined C1>C2, C2>Re, Mi>Re, Re>C1
+== 1000-4401 (7 steps): PC consensus = flowsheet 1/6, combined = flowsheet 4/6, combined edge counts {('Reactor', 'Column1'): 6, ('Column1', 'Column2'): 6, ('Mixer', 'Reactor'): 5, ('Column2', 'Reactor'): 1}

@@ -1,0 +1,13 @@
+# Course material and the published paper: not redistributed here
+*.xlsx
+*.docx
+*.fig
+*.jpg
+Srivastava_*.pdf
+NYS (*
+NYS_2 (*
+# Generated or temporary files
+__pycache__/
+.ipynb_checkpoints/
+.nb_tmp
+extra_checks/rerun/

@@ -1,0 +1,12 @@
+LIM_Q=0.99   seed 42: detected 11/11 extra 1 delay 8 far 0.01 T1 7/11 T3(true graph) 11/11
+LIM_Q=0.99   seed  1: detected 11/11 extra 2 delay 7 far 0.0175 T1 9/11 T3(true graph) 10/11
+LIM_Q=0.99   seed  2: detected 11/11 extra 0 delay 6 far 0.01 T1 9/11 T3(true graph) 9/11
+LIM_Q=0.995  seed 42: detected 11/11 extra 1 delay 7 far 0.005 T1 7/11 T3(true graph) 11/11
+LIM_Q=0.995  seed  1: detected 11/11 extra 0 delay 7 far 0.01 T1 8/11 T3(true graph) 10/11
+LIM_Q=0.995  seed  2: detected 11/11 extra 1 delay 7 far 0.005 T1 9/11 T3(true graph) 11/11
+LIM_Q=0.999  seed 42: detected 11/11 extra 1 delay 8 far 0.0025 T1 7/11 T3(true graph) 11/11
+LIM_Q=0.999  seed  1: detected 11/11 extra 0 delay 7 far 0.0025 T1 8/11 T3(true graph) 11/11
+LIM_Q=0.999  seed  2: detected 11/11 extra 1 delay 7 far 0.0025 T1 9/11 T3(true graph) 11/11
+LIM_Q=0.9999 seed 42: detected 11/11 extra 1 delay 8 far 0.0025 T1 7/11 T3(true graph) 11/11
+LIM_Q=0.9999 seed  1: detected 11/11 extra 0 delay 7 far 0.0025 T1 8/11 T3(true graph) 11/11
+LIM_Q=0.9999 seed  2: detected 11/11 extra 1 delay 7 far 0.0025 T1 9/11 T3(true graph) 11/11

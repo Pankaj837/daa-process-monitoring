@@ -1,0 +1,35 @@
+noise 0.1%      seed 42: combined graph C1>C2, Mi>C1, Mi>Re, Re>C1     T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 0.1%      seed  1: combined graph C1>C2, Mi>C1, Mi>Re, Re>C1     T3 comb 10/11  comb+onset 10/11  onset only 11/11
+noise 0.1%      seed  2: combined graph C1>C2, Mi>C1, Mi>Re, Re>C1     T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 0.1%      seed  3: combined graph C1>C2, Mi>C1, Mi>Re, Re>C1     T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 0.1%      seed  4: combined graph C1>C2, Mi>Re, Re>C1, Re>C2     T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 0.1%      seed  5: combined graph C1>C2, Mi>C1, Mi>Re, Re>C1     T3 comb 10/11  comb+onset 10/11  onset only 11/11
+== noise 0.1%: combined=flowsheet 0/6  T3 comb 64/66  comb+onset 64/66  onset only 66/66
+noise 0.3%      seed 42: combined graph C1>C2, Mi>C1, Mi>Re, Re>C1, Re>C2 T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 0.3%      seed  1: combined graph C1>C2, Mi>C1, Mi>Re, Re>C1     T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 0.3%      seed  2: combined graph = flowsheet                    T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 0.3%      seed  3: combined graph C1>C2, Mi>C1, Mi>Re, Re>C1     T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 0.3%      seed  4: combined graph = flowsheet                    T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 0.3%      seed  5: combined graph C1>C2, Mi>C1, Mi>Re, Re>C1, Re>C2 T3 comb 10/11  comb+onset 10/11  onset only 11/11
+== noise 0.3%: combined=flowsheet 2/6  T3 comb 65/66  comb+onset 65/66  onset only 66/66
+noise 1%        seed 42: combined graph = flowsheet                    T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 1%        seed  1: combined graph = flowsheet                    T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 1%        seed  2: combined graph = flowsheet                    T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 1%        seed  3: combined graph = flowsheet                    T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise 1%        seed  4: combined graph = flowsheet                    T3 comb 10/11  comb+onset 10/11  onset only 11/11
+noise 1%        seed  5: combined graph C1>C2, C2>Re, Mi>Re, Re>C1     T3 comb 10/11  comb+onset 11/11  onset only 11/11
+== noise 1%: combined=flowsheet 5/6  T3 comb 64/66  comb+onset 65/66  onset only 66/66
+noise 3%        seed 42: combined graph C1>C2, Re>C1                   T3 comb 5/7  comb+onset 6/7  onset only 6/7
+noise 3%        seed  1: combined graph C1>C2, Re>C1                   T3 comb 6/9  comb+onset 7/9  onset only 7/9
+noise 3%        seed  2: combined graph C1>C2, Re>C1                   T3 comb 10/12  comb+onset 10/12  onset only 10/12
+noise 3%        seed  3: combined graph C1>C2, Re>C1                   T3 comb 6/7  comb+onset 7/7  onset only 7/7
+noise 3%        seed  4: combined graph C1>C2, Re>C1                   T3 comb 6/9  comb+onset 7/9  onset only 6/9
+noise 3%        seed  5: combined graph C1>C2, Re>C1                   T3 comb 6/8  comb+onset 8/8  onset only 8/8
+== noise 3%: combined=flowsheet 0/6  T3 comb 39/52  comb+onset 45/52  onset only 44/52
+noise realistic seed 42: combined graph = flowsheet                    T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise realistic seed  1: combined graph = flowsheet                    T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise realistic seed  2: combined graph = flowsheet                    T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise realistic seed  3: combined graph = flowsheet                    T3 comb 11/11  comb+onset 11/11  onset only 11/11
+noise realistic seed  4: combined graph = flowsheet                    T3 comb 10/11  comb+onset 10/11  onset only 11/11
+noise realistic seed  5: combined graph C1>C2, C2>Re, Mi>Re, Re>C1     T3 comb 10/11  comb+onset 11/11  onset only 11/11
+== noise realistic: combined=flowsheet 5/6  T3 comb 64/66  comb+onset 65/66  onset only 66/66
