@@ -1,5 +1,7 @@
 # DAA process monitoring: fault detection, causal graph and root cause
 
+[![CI](https://github.com/Pankaj837/daa-process-monitoring/actions/workflows/ci.yml/badge.svg)](https://github.com/Pankaj837/daa-process-monitoring/actions/workflows/ci.yml)
+
 Finding which unit of a chemical plant caused a disturbance, from sensor data alone. The plant is a simulated diacetone alcohol (DAA) process: Mixer → Reactor → Column C1 → Column C2, with the recycle removed. This was a course assignment (NYS 2026) with three tasks:
 
 1. **Detect and isolate** step changes in the manipulated variables (MVs) with hierarchical PCA–SFA and relative reconstruction-based contributions (rRBC).
@@ -56,6 +58,8 @@ jupyter nbconvert --to notebook --execute NYS_corrected.ipynb
 ```
 
 This takes about 10 minutes. See [`extra_checks/README.md`](extra_checks/README.md) for the other checks.
+
+Without the data, `pytest` (needs `pytest` and `nbformat`) checks that the results table above matches the saved hold-out results. It also runs on every push.
 
 ## Reference
 
