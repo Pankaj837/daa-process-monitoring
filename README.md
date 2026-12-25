@@ -32,6 +32,8 @@ rRBC alone is almost always right for the column steps. It is often wrong for th
 
 **Limits.** All seeds are noise realisations of one simulated run, so the scores show robustness to noise, not to other step sizes or operating points. Detection assumes white noise: strongly correlated or heavy-tailed noise causes false alarms. The report tests this and gives a recalibrated version.
 
+**Known issues.** Detection delays (report, notebook and `extra_checks/`) are measured to the first of the three alarms in a row that declare an event. The alarm can only be confirmed 2 minutes later, so add 2 minutes for the real-time delay (for example, a median of 8 minutes is 10 minutes in real time). The diagnosis also needs about 10 minutes of data after detection, because the unit indices and rRBC use the 10-minute window that starts at the detection time. This supersedes the report's wording (check S, Table A5) that the onset rule needs no data after detection.
+
 ## Files
 
 | File | What it is |
