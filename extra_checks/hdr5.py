@@ -1,6 +1,6 @@
 import os; __file__ = os.path.abspath(__file__); exec(open(os.path.join(os.path.dirname(__file__), 'hdr.py'), encoding='utf-8').read())
 # full final pipeline on one noisy data set; returns counts
-FARWIN = np.arange(4070, 4401)          # fixed normal window for false-alarm rates (independent of TRAIN)
+FARWIN = np.arange(4070, 4401)          # normal window for false-alarm rates: the same rows the limit is read from, so far is about 1 - LIM_Q by construction
 def graphs(Xs, on, sg):
     with contextlib.redirect_stdout(io.StringIO()): cg = consensus_graph(Xs, verbose=False)
     cmb, gc = combined_graph(Xs, consensus_counts); og, _ = onset_graph(on, sg)
