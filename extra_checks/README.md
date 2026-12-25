@@ -28,7 +28,7 @@ Most take 5–30 minutes. `bash run_all.sh` reruns all of them, five at a time, 
 | jobN_onsetsens | Onset rule settings | Wide plateau of 66/66 |
 | jobO_onsetmodel | Onset rule with other model settings | Stable |
 | jobP_final | Combined graph + onset vs noise | 64–65/66 up to 1% |
-| jobS_speed | Diagnosis speed; one seed-4 miss explained | No data needed after detection |
+| jobS_speed | Diagnosis speed; one seed-4 miss explained | 66/66 with the onset search ending at detection, but the 10-minute index windows still need about 10 minutes of data after detection (see the main README) |
 | jobT_excite | Graphs learned from part of the record | The Mixer edge needs a clean Mixer step |
 | jobV_20seeds | All rules on 20 new seeds | Combined + onset 219/220 |
 | jobW_gated | Requiring a fresh rise for "anomalous" | Neutral; not adopted |
