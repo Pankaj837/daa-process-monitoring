@@ -10,7 +10,7 @@ Finding which unit of a chemical plant caused a disturbance, from sensor data al
 
 **Start with the [report (PDF)](NYS_report_revised.pdf)** or the [notebook](NYS_corrected.ipynb), which is saved with all its outputs.
 
-The original course project was done in a team; this reworked version is by Pankaj Gurjar, with AI assistance.
+The original course project was done in a team; this reworked version is by Pankaj Gurjar.
 
 ## Results
 
