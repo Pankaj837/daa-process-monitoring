@@ -32,4 +32,7 @@ for m in where flat; do for k in white AR=0.5 AR=0.9 t3; do echo "$m $k results_
   xargs -P 4 -L 1 bash -c 'out=$0; python -I -X utf8 jobZ9_sensor_alarm.py "$@" 2>&1 | grep -v Warn > rerun/$out; echo "finished $out $(date +%H:%M)"'
 # jobZ10: the hold-out test broken down by step and edge, five blocks of ten seeds
 printf '%s\n' 200 210 220 230 240 | xargs -P 5 -I{} bash -c 'python -I -X utf8 jobZ10_per_step.py {} $(({}+10)) 2>&1 | grep -v Warn > rerun/results_Z10_per_step_{}.txt; echo "finished jobZ10 {} $(date +%H:%M)"'
+# jobZ11: noise only, needs no plant data
+printf '%s\n' '0 5' '5 10' '10 15' '15 20' '1000 1005' '1005 1010' | xargs -P 5 -L 1 bash -c 'python -I -X utf8 jobZ11_noise_only.py $0 $1 > rerun/z11_$0.txt'
+(cd rerun && cat z11_0.txt z11_5.txt z11_10.txt z11_15.txt z11_1000.txt z11_1005.txt > results_Z11_noise_only.txt && rm z11_*.txt)
 echo ALL DONE

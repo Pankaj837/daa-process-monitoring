@@ -32,6 +32,18 @@ def test_readme_quotes_the_holdout_results():
     assert f"| **{total['vflow']} of 50 seeds** |" in README
     assert f"| **{total['T3final']} of {det} ({total['T3final'] / det:.1%})**" in README
     assert total["T3final"] == total["T3true"], "README: the same as with the true flowsheet"
+    assert f"| {total['extra']} in the 50 runs |" in README
+    assert f"onset order alone | {total['ogflow']} of 50 seeds |" in README
+    assert f"onset times, no graph | {total['T3onset']} of {det} ({total['T3onset'] / det:.1%}) |" in README
+    assert sum(row["T3onset"] > row["T3true"] for row in rows.values()) == 4, "README: 4 of the 50 seeds"
+
+
+def test_readme_quotes_the_noise_only_check():
+    text = (ROOT / "extra_checks" / "results_Z11_noise_only.txt").read_text(encoding="utf-8")
+    runs = sum(map(int, re.findall(r"^(\d+) noise-only runs", text, re.M)))
+    events = {rows: sum(map(int, re.findall(rf"^{rows} training rows: (\d+) false events", text, re.M))) for rows in (100, 401)}
+    assert f"100 rows gave {events[100]} false events in {runs} runs and 401 rows gave {events[401]}" in README
+    assert max(map(float, re.findall(r"T2\| = (\S+)", text))) < 1e-13
 
 
 def test_notebook_is_valid_and_saved_without_errors():

@@ -1,0 +1,24 @@
+5 noise-only runs (seeds 0-4), 3830 minutes each
+largest |Ts2 + Tf2 - T2| = 5.3e-14
+401 training rows: 0 false events, 0.05% of the minutes above the 99.9% limit
+100 training rows: 37 false events, 2.25% of the minutes above the 99.9% limit
+5 noise-only runs (seeds 5-9), 3830 minutes each
+largest |Ts2 + Tf2 - T2| = 5.3e-14
+401 training rows: 0 false events, 0.05% of the minutes above the 99.9% limit
+100 training rows: 17 false events, 0.97% of the minutes above the 99.9% limit
+5 noise-only runs (seeds 10-14), 3830 minutes each
+largest |Ts2 + Tf2 - T2| = 5.3e-14
+401 training rows: 1 false events, 0.05% of the minutes above the 99.9% limit
+100 training rows: 22 false events, 1.50% of the minutes above the 99.9% limit
+5 noise-only runs (seeds 15-19), 3830 minutes each
+largest |Ts2 + Tf2 - T2| = 8.2e-14
+401 training rows: 0 false events, 0.03% of the minutes above the 99.9% limit
+100 training rows: 10 false events, 0.62% of the minutes above the 99.9% limit
+5 noise-only runs (seeds 1000-1004), 3830 minutes each
+largest |Ts2 + Tf2 - T2| = 4.6e-14
+401 training rows: 0 false events, 0.00% of the minutes above the 99.9% limit
+100 training rows: 16 false events, 1.15% of the minutes above the 99.9% limit
+5 noise-only runs (seeds 1005-1009), 3830 minutes each
+largest |Ts2 + Tf2 - T2| = 5.0e-14
+401 training rows: 1 false events, 0.04% of the minutes above the 99.9% limit
+100 training rows: 24 false events, 1.49% of the minutes above the 99.9% limit
